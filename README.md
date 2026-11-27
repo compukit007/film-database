@@ -85,6 +85,11 @@ Herkennen (afleveringen van een serie)
 - Meer afleveringen in een bestand (bijv. "S01E01-E03 - Air Extended"): kies bij "Wat is het?" de regel
   met alle delen samen (S01E01-E03). Staat het in de naam, dan kiest hij die vanzelf. In de database
   tellen dan alle drie de afleveringen als aanwezig.
+- Twee (of meer) afleveringen in een bestand, ook een dvd of iso: typ in het vak naast "Zoek titel" bijv.
+  s1 e2-3 of s1 e2 e3 e4 en druk op Enter. Kies dan de regel met S01E02-E03 en klik op "Dit is het".
+  Staan er twee titels in de naam met " - " of " _ " ertussen ("S01E02 - The Big Face Off - Skeletons in
+  the Closet"), dan ziet het programma dat meestal zelf.
+  Bij drie of meer afleveringen krijgt het bestand alleen de nummers in de naam (S01E01-E05).
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
   nooit twee bestanden dezelfde aflevering.
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
