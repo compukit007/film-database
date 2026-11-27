@@ -1,8 +1,6 @@
 # Film database
 
-**Downloaden:** klik rechts op **Releases** (of ga naar https://github.com/compukit007/film-database/releases/latest) en download `Film.database.exe`, `Film.database.exe.config` en `Lees.mij.txt`. Zet de exe en de config in dezelfde map. Je mag ze hernoemen naar `Film database.exe` en `Film database.exe.config`.
-
-```text
+```
 Film database
 =============
 
@@ -90,6 +88,8 @@ Herkennen (afleveringen van een serie)
   Staan er twee titels in de naam met " - " of " _ " ertussen ("S01E02 - The Big Face Off - Skeletons in
   the Closet"), dan ziet het programma dat meestal zelf.
   Bij drie of meer afleveringen krijgt het bestand alleen de nummers in de naam (S01E01-E05).
+- Een dvd-map (met VIDEO_TS of BDMV erin): met "Ook de naam goedzetten" krijgt de map zelf de goede
+  naam, bijv. "Alfred J. Kwak (1989) - S01E01-E13". Wat erin staat blijft zoals het is.
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
   nooit twee bestanden dezelfde aflevering.
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
@@ -343,4 +343,5 @@ Map Reserve
 
 Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
 Dan moet je hem in je virusscanner toestaan.
+
 ```
