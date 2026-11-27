@@ -115,10 +115,10 @@ Nieuwe versies (zelf bijwerken)
 -------------------------------
 Bij het starten kijkt het programma op internet (github.com/compukit007/film-database) of er een
 nieuwere versie is. Is die er, dan vraagt het: "Nu bijwerken?"
-- Ja: het programma downloadt de nieuwe versie, sluit even af, zet de nieuwe op zijn plek (met
+- Ja: het programma downloadt de nieuwe versie (en deze Lees mij.txt), sluit even af, zet de nieuwe op zijn plek (met
   dezelfde naam, ook als je hem hernoemd hebt) en start vanzelf opnieuw. Je database en
   instellingen blijven gewoon staan.
-- Nee: die versie wordt overgeslagen. Bij een nog nieuwere versie vraagt hij het weer.
+- Nee: nu niet. De volgende keer dat je het programma start, vraagt hij het weer.
 Zonder internet merk je er niets van. Het programma moet wel in een gewone map staan (niet in
 Program Files en niet in een zip), anders mag het zichzelf niet vervangen.
 De nieuwste versie en deze uitleg kun je ook zelf downloaden op:
