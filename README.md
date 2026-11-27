@@ -1,0 +1,341 @@
+# Film database
+
+**Downloaden:** klik rechts op **Releases** (of ga naar https://github.com/compukit007/film-database/releases/latest) en download `Film.database.exe`, `Film.database.exe.config` en `Lees.mij.txt`. Zet de exe en de config in dezelfde map. Je mag ze hernoemen naar `Film database.exe` en `Film database.exe.config`.
+
+```text
+Film database
+=============
+
+Starten: dubbelklik op "Film database.exe".
+Laat "Film database.exe.config" ernaast staan: daardoor kan het programma ook bij bestanden
+met een heel lange naam of in heel diepe mappen (meer dan 260 tekens).
+
+De eerste keer starten kan even duren (soms een halve minuut of langer): je virusscanner
+controleert het programma eerst. Even geduld dus, en niet steeds opnieuw dubbelklikken.
+Krijg je in die tijd deze melding:
+  "Het besturingssysteem heeft momenteel niet de juiste configuratie om deze toepassing uit te voeren."
+dan is de virusscanner nog bezig. Klik op OK, wacht een minuutje en start het programma opnieuw.
+Blijft het gebeuren, of zegt de virusscanner dat het programma verdacht is? Zie onderaan
+(Let op: sommige virusscanners ...).
+
+
+Wat doet het programma?
+-----------------------
+Film database houdt je hele film- en seriesverzameling bij: welke films en afleveringen je hebt,
+waar ze staan, in welke kwaliteit, en met de gegevens en posters van TMDb erbij. Daarnaast helpt
+het bij het binnenhalen en opruimen van downloads.
+
+Het hoofdmenu:
+- NZB-wachtwoorden uitlezen: haalt de wachtwoorden uit nieuwe NZB-bestanden en bewaart ze.
+- Rar's uitpakken: pakt downloads uit met die bewaarde wachtwoorden.
+- Films sorteren: zet nieuwe films in genremappen (Actie, Komedie, ...). Heb je de film al,
+  dan zegt hij dat (en of de nieuwe beter is). Een verzameling wordt per film bekeken.
+- Afspeelbaar controleren: kijkt of de Chromecast/Kodi de films in een map kan afspelen.
+  Zo niet, dan kun je ze apart zetten om om te zetten.
+- Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
+  repareert kapotte downloads (met par2).
+- Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
+- Films: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
+  verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
+    Database bijwerken  - je mappen doorzoeken en alles bijwerken (doe dit na elke verandering)
+    Locaties            - de mappen waar je films staan
+    Dubbele uitzoeken   - films die je vaker hebt, met welke versie de beste is
+                          (Andere film...: is een versie eigenlijk een andere film of een ander jaar?
+                          Koppel hem aan de goede film; daarna kan het bestand ook die naam krijgen)
+    Dubbele series      - afleveringen die je vaker hebt, per seizoen
+                          (Ander nummer...: heeft een aflevering het verkeerde nummer in de naam? Kies het
+                          goede seizoen en nummer; het bestand krijgt de nieuwe naam en gaat naar de map
+                          van dat seizoen. Kijk bij twijfel eerst met Afspelen of het echt dezelfde is.)
+    Alles op zijn plek  - films netjes in de goede map zetten
+    Bewerken            - zelf titel, jaar, reeks en omschrijving invullen
+    Afspelen / Afspelen op Kodi / Map openen
+  Sorteren: klik in de lijst met films (en in de lijst met series) bovenaan op de naam van een
+  kolom, bijv. Titel, Jaar, Grootte of Map. De lijst staat dan op volgorde van die kolom.
+  Klik nog een keer op dezelfde kolom voor de omgekeerde volgorde (oplopend / aflopend).
+  (In sommige lijsten, zoals Herkennen en Dubbele uitzoeken, kan dat niet: daar moeten de
+  regels die bij elkaar horen bij elkaar blijven staan.)
+- 18+ films: dezelfde mogelijkheden, maar in een eigen, aparte database (eventueel met wachtwoord).
+- Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
+- Lijst maken: een lijst van je films (Excel, webpagina of tekst).
+- Instellingen: mappen, programma's, sleutels, Kodi's en de taal.
+- Genres beheren: je eigen genres (mappen bij Films sorteren).
+(Er is ook een Opera-modus, voor opera-opnames in plaats van films: zie "Opera-modus" verderop.)
+
+Het programma verplaatst of hernoemt nooit zomaar iets: je ziet altijd eerst wat er gaat gebeuren,
+en pas als je op de knop klikt (Verplaatsen, Uitvoeren, ...) gebeurt het.
+
+
+Verkeerde serie, of bestanden in de verkeerde map
+--------------------------------------------------
+Klik in de lijst op een serie of aflevering en klik op "Andere serie kiezen...". Je kiest dan wat je
+aan een andere serie (of film) wilt koppelen:
+- Een of meer losse bestanden: voor bestanden die in de verkeerde map staan. Je krijgt een lijst met
+  alle bestanden van de serie (het bestand waar je op stond is al aangevinkt). Vink aan wat bij een
+  andere serie hoort, klik op "Verder..." en zoek de goede serie. De rest van de map blijft gewoon
+  bij de oude serie. Horen de bestanden bij verschillende series? Doe ze dan een voor een.
+- Alleen deze map: als een serie uit meer mappen bestaat en een van die mappen verkeerd is.
+- De hele serie: als de hele serie verkeerd gekoppeld is.
+Kies je bij het zoeken links een film (bijv. "Serenity" tussen de specials van Firefly), dan wordt
+het een film. De bestanden blijven waar ze staan. Terugzetten: Bewerken... en het vak
+"Hoort bij serie" leegmaken.
+
+Herkennen (afleveringen van een serie)
+- Delen in woorden worden ook herkend: "Inferno, Episode Two" of "Invasion of the Dinosaurs,
+  Part Three" is deel 2 of deel 3 van dat verhaal.
+- Meer afleveringen in een bestand (bijv. "S01E01-E03 - Air Extended"): kies bij "Wat is het?" de regel
+  met alle delen samen (S01E01-E03). Staat het in de naam, dan kiest hij die vanzelf. In de database
+  tellen dan alle drie de afleveringen als aanwezig.
+- "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
+  nooit twee bestanden dezelfde aflevering.
+- Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
+  een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
+  Nee = die overslaan.
+- Is de nieuwe naam van een bestand al bezet, dan verandert er niets aan dat bestand (ook niet in
+  de database) en zie je dat in het overzicht.
+
+
+De eerste keer
+--------------
+- Mist de Microsoft Access Database Engine (64-bits), dan vraagt het programma of het die mag
+  installeren (het installatiebestand staat in de map Reserve). Windows vraagt daarna om toestemming.
+  Staat er 32-bits Office op en lukt het installeren niet? Start dan in een opdrachtvenster, in de
+  map Reserve:  accessdatabaseengine_X64.exe /passive   (Office blijft gewoon werken)
+- Het programma vraagt om een TMDb-sleutel (zie hieronder). Die vul je in bij Instellingen,
+  tabblad API-sleutels. Zonder sleutel werkt het programma ook, maar dan zonder posters,
+  omschrijvingen, genres, verzamelingen en series van TMDb, en werkt Films sorteren niet.
+  Die vraag komt maar een keer (ook als je Nee kiest). De sleutel invullen of veranderen kan altijd
+  bij Instellingen, tabblad API-sleutels.
+- Start het programma niet vanuit een zip-bestand: pak de zip eerst uit (rechtsklik > Alles uitpakken)
+  naar een vaste map. Anders worden je instellingen niet bewaard (het programma waarschuwt dan).
+- De database (Filmdatabase.mdb) wordt vanzelf gemaakt, naast het programma.
+- Kies daarna bij Films > Locaties de mappen waar je films staan, en klik op Database bijwerken.
+
+
+Nieuwe versies (zelf bijwerken)
+-------------------------------
+Bij het starten kijkt het programma op internet (github.com/compukit007/film-database) of er een
+nieuwere versie is. Is die er, dan vraagt het: "Nu bijwerken?"
+- Ja: het programma downloadt de nieuwe versie, sluit even af, zet de nieuwe op zijn plek (met
+  dezelfde naam, ook als je hem hernoemd hebt) en start vanzelf opnieuw. Je database en
+  instellingen blijven gewoon staan.
+- Nee: die versie wordt overgeslagen. Bij een nog nieuwere versie vraagt hij het weer.
+Zonder internet merk je er niets van. Het programma moet wel in een gewone map staan (niet in
+Program Files en niet in een zip), anders mag het zichzelf niet vervangen.
+De nieuwste versie en deze uitleg kun je ook zelf downloaden op:
+  https://github.com/compukit007/film-database/releases/latest
+
+
+TMDb-sleutel aanvragen (gratis, voor de gegevens, posters en genres van films en series)
+--------------------------------------------------------------------------------------
+1. Ga naar www.themoviedb.org en klik rechtsboven op "Word lid" (Join TMDB).
+   Maak een account en bevestig je e-mailadres (je krijgt een mail).
+2. Log in. Klik rechtsboven op je profielplaatje > Instellingen (Settings) > API.
+3. Klik op "Create" / "Request an API key" en kies "Developer" (persoonlijk gebruik).
+4. Accepteer de voorwaarden en vul het formulier in:
+   - Type of use: Personal / Desktop application
+   - Application name: bijv. Film database
+   - Application URL: mag bijv. http://localhost
+   - Application summary: bijv. "Mijn eigen filmverzameling bijhouden"
+   - en je naam en adresgegevens.
+5. Daarna zie je op de API-pagina twee dingen: de "API Key" (kort) en het
+   "API Read Access Token" (heel lang). Je mag een van de twee gebruiken.
+6. In het programma: Instellingen > tabblad API-sleutels > plak de sleutel bij
+   "TMDb API-sleutel" > klik op Testen > Opslaan.
+
+
+ThePornDB-sleutel aanvragen (alleen nodig voor de 18+ films)
+------------------------------------------------------------
+1. Ga naar theporndb.net en maak een account (Register). Bevestig je e-mailadres.
+2. Log in en ga naar theporndb.net/user/api-tokens
+3. Maak een nieuwe token (geef hem een naam, bijv. Film database) en kopieer hem.
+   Let op: bewaar hem meteen, hij is later niet meer te zien.
+4. In het programma: open de 18+ films en klik in het 18+ menu op "ThePornDB-sleutel...".
+   Plak de token en klik op OK. Het programma controleert of hij werkt.
+   (De token staat alleen in de 18+ database, niet in de gewone.)
+
+Deel je sleutels niet met anderen: iedereen maakt zijn eigen (gratis) sleutel.
+
+
+Waar staat wat (te veranderen bij Instellingen, tabblad "Database en NZB's")
+--------------------------------------------------------------------------
+- Filmdatabase.mdb: de gewone database (films, series, NZB-wachtwoorden, je sleutels)
+- Filmdatabase 18+.mdb: de aparte database voor de 18+ films
+- Database backup: reservekopieen van de databases (de nieuwste 5 per database blijven)
+Standaard staan ze allemaal naast het programma.
+
+Een tweede, aparte verzameling bijhouden (bijv. om een stapel gekregen films uit te zoeken)?
+Zet een kopie van Film database.exe in een andere map. Die kopie maakt daar zijn eigen database.
+Zet dan bij Instellingen (tabblad "Database en NZB's", onderaan) het vinkje aan:
+"De instellingen van dit programma apart bewaren". Start het programma opnieuw.
+Vanaf dan heeft die kopie zijn eigen mappen, Kodi's en genres (in de map Instellingen naast het
+programma) en verandert er niets aan de instellingen van je gewone programma.
+Zonder dat vinkje delen alle kopieen op de computer dezelfde instellingen.
+(Je sleutels staan niet in de instellingen maar in de database.)
+Geef je het programma aan iemand anders, geef dan alleen Film database.exe, Lees mij.txt en de map
+Reserve (niet je database en niet de map Instellingen).
+
+Opera-modus (een apart programma voor opera's)
+==============================================
+Het programma kan ook opera-opnames bijhouden en sorteren in plaats van films: beeld (dvd, iso, mkv,
+mp4) en muziek (flac, mp3). Alles wordt per componist gesorteerd, in mappen met de achternaam in
+hoofdletters (VERDI, MOZART, PUCCINI ...). Je filmprogramma merkt hier niets van.
+
+A. Instellen (een keer)
+-----------------------
+1. Maak een nieuwe map, bijv. "Opera database", en zet daar een kopie van Film database.exe in.
+   (Je mag hem hernoemen, bijv. "Opera database.exe".) Gebruik dus NIET je filmprogramma zelf.
+   Niet starten vanuit een zip-bestand: eerst uitpakken (rechtsklik > Alles uitpakken).
+2. Start de kopie. De vraag om de TMDb-sleutel komt maar een keer; klik op Nee (voor opera's is die
+   sleutel niet nodig).
+3. Ga naar Instellingen, tabblad "Database en NZB's", en zet onderaan het vinkje aan:
+   "De instellingen van dit programma apart bewaren". Klik op OK, sluit het programma en start het
+   opnieuw. (Naast het programma staat nu een map Instellingen.)
+4. Ga naar Instellingen, tabblad "Opera":
+   - Vinkje "Opera-modus" aan.
+   - Map voor beeld: waar de opnames met beeld heen moeten (bijv. O:\BEELD).
+     Daaronder komen vanzelf de mappen DVD, ISO, MKV, MP4 ... met daarin de componisten.
+   - Map voor audio: waar de muziek heen moet (bijv. O:\AUDIO).
+     Daaronder komen vanzelf de mappen FLAC, MP3 ... met daarin de componisten.
+   - "Opnames verplaatsen naar de componistmappen":
+       aan = het programma zet de opnames op hun plek, bijv. O:\BEELD\MKV\VERDI\... en O:\AUDIO\FLAC\VERDI\...
+       uit = de bestanden blijven staan waar ze staan en komen alleen in de database.
+   - Onderaan (mag leeg blijven):
+       De opera-database: waar het databasebestand staat (standaard Operadatabase.mdb naast het programma).
+       Map voor de reservekopieen (standaard de map "Database backup" naast de database).
+   Bestaat een map nog niet, dan vraagt het programma of het hem moet aanmaken.
+   Bij OK maakt het programma de opera-database meteen op de gekozen plek. Had je al een opera-database
+   op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
+   Klik op OK, sluit het programma en start het opnieuw. Het menu heet dan "Wat wil je doen? (opera)".
+
+B. Het menu
+-----------
+Het menu ziet eruit als het filmmenu:
+  links:  Opera's sorteren, Afspeelbaar controleren
+  rechts: Opera's, Database bewerken, Dubbele opera's, Lijst maken, Instellingen
+(NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en Dvd naar ISO staan er niet in: die horen bij
+het filmprogramma.)
+
+C. Opera's sorteren (opnames zoeken en in de database zetten)
+-------------------------------------------------------------
+1. Klik op Toevoegen... en kies de map waar opnames staan (bijv. O:\). Je kunt meer mappen toevoegen;
+   het programma onthoudt ze. Weghalen haalt een map uit het lijstje (niet van de schijf).
+2. Klik op Zoeken. Het programma vindt dvd-mappen (VIDEO_TS), iso's, mkv's, mp4's en mappen met
+   flac of mp3. Een map met CD1, CD2 ... of een opera in delen (Act I, Act II ...) telt als een opname.
+3. Het programma zoekt zelf de componist op, ook als alleen de opera in de naam staat (Aida = Verdi).
+   Kolom "Herkend aan": naam = de componist stond in de naam, titel = gevonden via de opera,
+   map = de map heet al naar de componist.
+   Gele regels: de componist is niet gevonden. Klik op het vak Componist en typ hem zelf (bijv. VERDI).
+   Klopt een componist of opera niet, dan verander je hem op dezelfde manier.
+4. Vink aan wat je wilt en klik op "Aangevinkte verplaatsen..." (of "Aangevinkte in de lijst zetten..."
+   als verplaatsen uit staat). Er gebeurt niets voordat je dat bevestigt.
+   Wat waarheen verplaatst is, staat in "opera verplaatst.txt" in de map Instellingen.
+Tip: probeer het de eerste keer op een map met verplaatsen uit, dan zie je of de componisten kloppen.
+Let op: Johann Strauss en Richard Strauss komen allebei in de map STRAUSS.
+
+D. Opera's (je verzameling bekijken)
+------------------------------------
+Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je bovenaan.
+- Afspelen (of dubbelklik): speelt de opname af. Map openen: opent de map in de Verkenner.
+- Bewerken...: kies een opname en klik op Bewerken... Dan kun je de componist, de opera, de naam van
+  de opname en de plek veranderen. (Snel: klik op een vak in de lijst en typ.) Wordt meteen bewaard;
+  het bestand zelf wordt niet verplaatst of hernoemd.
+- Uit de lijst halen: de regel weghalen (het bestand zelf blijft staan).
+- Opruimen: haalt opnames die niet meer op hun plek staan uit de lijst. Een schijf die niet
+  aangesloten is, wordt overgeslagen.
+- Sorteren: klik bovenaan op een kolom (nog een keer = andersom). Het programma onthoudt dat in de
+  opera-database: de lijst staat de volgende keer weer zo, tot je op een andere kolom klikt.
+
+E. Database bewerken (zoals Films > Database bijwerken)
+-------------------------------------------------------
+Bovenaan: Zoeken, en kiezen op Componist, Locatie en Soort (Beeld of Muziek).
+In de lijst: componist, opera, opname, soort, formaat (DVD, ISO, MKV, FLAC ...), grootte, datum,
+bestand, map en locatie. Klik bovenaan op een kolom om te sorteren (nog een keer = andersom); dat wordt
+onthouden in de opera-database, tot je het verandert. Rechts staat de gekozen opname.
+- Locaties...: de mappen waar je opnames staan (dezelfde als bij Opera's sorteren).
+- Bijwerken: doorzoekt de locaties (en de mappen voor beeld en audio) en zet opnames die nog niet in de
+  database staan erbij, met de herkende componist en opera. Er wordt niets verplaatst. Tijdens het
+  zoeken heet de knop Stoppen. Onderaan zie je hoeveel er nieuw zijn, en hoeveel er niet meer op hun
+  plek staan (die haal je weg met Opera's > Opruimen).
+- Afspelen (of dubbelklik), Map openen.
+- Bewerken...: componist, opera, opname en plek veranderen (alleen in de database; het bestand
+  blijft waar het is).
+- Uit de lijst halen...: de gekozen regels uit de database halen (met Ctrl of Shift meer tegelijk).
+  De bestanden zelf blijven staan.
+Is de database nog leeg, kies dan eerst Locaties... en klik op Bijwerken.
+
+E1. Dubbele opera's
+-------------------
+Opnames die je vaker hebt, per groep onder elkaar (blauwe regel = de groep).
+- Toon: "Zelfde opname" (dezelfde componist, opera en naam) of "Precies hetzelfde bestand" (even groot).
+- Alles begint op Houden. Alleen een kopie die precies even groot is, staat meteen op Prullenbak.
+  "LET OP: andere grootte" = misschien een andere opname: kijk zelf met Afspelen.
+- Bewerken...: is het eigenlijk een andere opera of opname? Verander de componist, opera of naam; dan
+  staat hij niet meer bij deze groep. (Alleen in de database; het bestand blijft waar het is.)
+- Opruimen...: wat op Prullenbak staat gaat naar de prullenbak en uit de database. Eerst zie je de lijst.
+  Van elke groep blijft er altijd een staan, en die moet echt op de schijf staan.
+  Terughalen: uit de prullenbak (op de diskstation uit #recycle).
+
+E2. Lijst maken
+--------------
+Een lijst van wat je hebt, met de namen zoals ze in de database staan.
+- Componist: alle componisten, of maar een.
+- Bestandstype: vink aan welke je wilt (bijv. alleen MP3, of alleen ISO). Achter elk type staat hoeveel
+  je ervan hebt. "alles aan" / "alles uit" zet ze in een keer aan of uit.
+- Kolommen: opera, naam van de opname, bestandstype, grootte, plek.
+- Per bestandstype apart: de lijst wordt opgedeeld (eerst alle DVD's, dan FLAC, ISO ...).
+- Volgorde: op componist en opera, op opera, of op naam.
+- Bestand: Excel, Word-document (.docx, met een nette tabel; opent ook in LibreOffice of WordPad),
+  webpagina (om te printen) of tekst. Je kiest zelf waar hij wordt opgeslagen; daarna gaat hij meteen open.
+
+F. Reservekopieen en de opera-lijst
+-----------------------------------
+- Voor elke keer verplaatsen, toevoegen, weghalen of bewaren maakt het programma een reservekopie van
+  de opera-database in de map voor reservekopieen. De laatste 5 blijven bewaard, de oudste gaat naar
+  de prullenbak.
+- Instellingen, tabblad Opera, "Opera-lijst bijwerken": haalt de nieuwste lijst met opera's en hun
+  componisten op bij Wikidata (gratis, duurt een paar minuten). Hoeft niet: er zit al een lijst in.
+- Gaat er iets mis, dan zegt de melding waar het gebeurde. Dat staat ook in "opera fouten.txt" in de
+  map Instellingen; stuur dat bestand mee als je om hulp vraagt.
+
+
+LET OP - de twee databases niet omwisselen!
+  Bij Instellingen zijn er twee vakken: "Database met de films en de wachtwoorden" en
+  "Database met de 18+ films".
+  Vul bij het gewone vak altijd het gewone bestand in (Filmdatabase.mdb) en bij het 18+ vak
+  altijd het 18+ bestand (Filmdatabase 18+.mdb). Kies je per ongeluk het verkeerde bestand
+  (of twee keer hetzelfde), dan komen je gewone films en je 18+ films door elkaar in een database
+  terecht, en dat is lastig weer uit elkaar te halen. Kijk dus goed naar de bestandsnaam
+  voordat je op OK klikt. Twijfel je? Laat het vak leeg: dan gebruikt hij de standaardplek.
+
+Map voor de reservekopieen (backup):
+  Je mag hier ook een map invullen die nog niet bestaat, bijv. D:\Film database\Backup.
+  Het programma vraagt dan of het die map moet aanmaken.
+  Tip: kies een plek op een andere schijf of de NAS, dan heb je een reserve als je pc kapot gaat.
+
+Mappen die nog niet bestaan:
+  Typ of kies je ergens in het programma een map die nog niet bestaat, dan vraagt het programma altijd
+  "Nu aanmaken?". Ja = de map wordt gemaakt, Nee = er gebeurt niets. Is de schijf of de netwerkmap
+  zelf er niet, dan krijg je een melding.
+
+
+Andere programma's
+------------------
+Voor het uitpakken en repareren van downloads gebruikt het programma:
+- UnRAR.exe (zit bij WinRAR), normaal in C:\Program Files\WinRAR\
+- par2.exe (zit bij SABnzbd), normaal in C:\Program Files\Spotnet\SABnzbd\win\par2\
+Staan ze ergens anders, dan zoekt het programma ze eerst zelf op de bekende plekken.
+Vindt hij ze niet, ga dan naar Instellingen, tabblad Programma's:
+- Zoeken... : zoekt het programma op de computer (eerst snel, daarna als je wilt de hele schijf)
+- Bladeren... : zelf aanwijzen waar het staat
+Zonder deze programma's werkt de filmdatabase gewoon, alleen uitpakken/repareren niet.
+
+
+Map Reserve
+-----------
+- Film database.ps1: het programma als script (als de exe niet wil starten:
+  rechtsklik > Uitvoeren met PowerShell)
+- accessdatabaseengine_X64.exe: de Access Database Engine van Microsoft
+
+Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
+Dan moet je hem in je virusscanner toestaan.
+```
