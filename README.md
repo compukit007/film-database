@@ -214,6 +214,8 @@ A. Instellen (een keer)
        uit = de bestanden blijven staan waar ze staan en komen alleen in de database.
    - Onderaan (mag leeg blijven):
        De opera-database: waar het databasebestand staat (standaard Operadatabase.mdb naast het programma).
+       Typ je alleen een naam (bijv. opera database.mdb), dan komt hij naast het programma. Op een andere
+       plek: typ de hele plek (bijv. F:\Opera\opera database.mdb) of gebruik Bladeren.
        Map voor de reservekopieen (standaard de map "Database backup" naast de database).
    Bestaat een map nog niet, dan vraagt het programma of het hem moet aanmaken.
    Bij OK maakt het programma de opera-database meteen op de gekozen plek. Had je al een opera-database
