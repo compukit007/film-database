@@ -16,6 +16,12 @@ dan is de virusscanner nog bezig. Klik op OK, wacht een minuutje en start het pr
 Blijft het gebeuren, of zegt de virusscanner dat het programma verdacht is? Zie onderaan
 (Let op: sommige virusscanners ...).
 
+Is er nog geen database (bij Films, Series, 18+ of Opera's), dan vraagt het programma wat het moet doen:
+  Ja = op de plek die bij Instellingen staat een nieuwe, lege database maken
+  Nee = Bladeren: kies een database die je al hebt, of typ in het venster een nieuwe naam
+        (bijv. Opera.mdb); dan maakt het programma die in de map waar je staat.
+De plek die je kiest wordt onthouden (zie ook Instellingen).
+
 
 Wat doet het programma?
 -----------------------
@@ -90,6 +96,8 @@ Herkennen (afleveringen van een serie)
   Bij drie of meer afleveringen krijgt het bestand alleen de nummers in de naam (S01E01-E05).
 - Een dvd-map (met VIDEO_TS of BDMV erin): met "Ook de naam goedzetten" krijgt de map zelf de goede
   naam, bijv. "Alfred J. Kwak (1989) - S01E01-E13". Wat erin staat blijft zoals het is.
+  Staan VIDEO_TS en AUDIO_TS los tussen andere bestanden (zonder eigen map), dan maakt het programma
+  een map met de goede naam en zet die twee erin.
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
   nooit twee bestanden dezelfde aflevering.
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
