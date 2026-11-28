@@ -55,6 +55,8 @@ Het hoofdmenu:
                           (Ander nummer...: heeft een aflevering het verkeerde nummer in de naam? Kies het
                           goede seizoen en nummer; het bestand krijgt de nieuwe naam en gaat naar de map
                           van dat seizoen. Kijk bij twijfel eerst met Afspelen of het echt dezelfde is.)
+                          (Alle seizoenen opruimen...: alle seizoenen van een serie in een keer, elk
+                          seizoen zoals het nu staat. Je ziet eerst per seizoen wat er weg gaat.)
     Alles op zijn plek  - films netjes in de goede map zetten
     Bewerken            - zelf titel, jaar, reeks en omschrijving invullen
     Afspelen / Afspelen op Kodi / Map openen
