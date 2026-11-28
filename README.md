@@ -1,8 +1,13 @@
 # Film database
 
+Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
+
 ```
 Film database
 =============
+
+Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
+Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen".
 
 Starten: dubbelklik op "Film database.exe".
 Laat "Film database.exe.config" ernaast staan: daardoor kan het programma ook bij bestanden
@@ -128,7 +133,7 @@ Nieuwe versies (zelf bijwerken)
 -------------------------------
 Bij het starten kijkt het programma op internet (github.com/compukit007/film-database) of er een
 nieuwere versie is. Is die er, dan vraagt het: "Nu bijwerken?"
-- Ja: het programma downloadt de nieuwe versie (en deze Lees mij.txt), sluit even af, zet de nieuwe op zijn plek (met
+- Ja: het programma downloadt de nieuwe versie (en deze Lees mij.txt en de handleiding), sluit even af, zet de nieuwe op zijn plek (met
   dezelfde naam, ook als je hem hernoemd hebt) en start vanzelf opnieuw. Je database en
   instellingen blijven gewoon staan.
 - Nee: nu niet. De volgende keer dat je het programma start, vraagt hij het weer.
