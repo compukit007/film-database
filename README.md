@@ -233,7 +233,7 @@ B. Het menu
 -----------
 Het menu ziet eruit als het filmmenu:
   links:  Opera's sorteren, Afspeelbaar controleren
-  rechts: Opera's, Database bewerken, Dubbele opera's, Lijst maken, Instellingen
+  rechts: Opera's, Database bewerken, Dubbele opera's beeld, Dubbele opera's geluid, Lijst maken, Instellingen
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en Dvd naar ISO staan er niet in: die horen bij
 het filmprogramma.)
 
@@ -288,6 +288,8 @@ Is de database nog leeg, kies dan eerst Locaties... en klik op Bijwerken.
 E1. Dubbele opera's
 -------------------
 Opnames die je vaker hebt, per groep onder elkaar (blauwe regel = de groep).
+Er zijn twee knoppen: Dubbele opera's beeld (dvd, iso, mkv, mp4 ...) en Dubbele opera's geluid
+(flac, mp3 ...). Zo staan beeld en geluid niet door elkaar.
 - Toon: "Zelfde opname" (dezelfde componist, opera en naam) of "Precies hetzelfde bestand" (even groot).
 - Alles begint op Houden. Alleen een kopie die precies even groot is, staat meteen op Prullenbak.
   "LET OP: andere grootte" = misschien een andere opname: kijk zelf met Afspelen.
