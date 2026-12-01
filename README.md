@@ -330,8 +330,8 @@ F. Reservekopieen en de opera-lijst
 
 
 LET OP - de twee databases niet omwisselen!
-  Bij Instellingen zijn er twee vakken: "Database met de films en de wachtwoorden" en
-  "Database met de 18+ films".
+  Bij Instellingen zijn er twee vakken: "Database met de films en de wachtwoorden" (tabblad
+  Database en NZB's) en "Database met de 18+ films" (tabblad 18+).
   Vul bij het gewone vak altijd het gewone bestand in (Filmdatabase.mdb) en bij het 18+ vak
   altijd het 18+ bestand (Filmdatabase 18+.mdb). Kies je per ongeluk het verkeerde bestand
   (of twee keer hetzelfde), dan komen je gewone films en je 18+ films door elkaar in een database
@@ -342,6 +342,8 @@ Map voor de reservekopieen (backup):
   Je mag hier ook een map invullen die nog niet bestaat, bijv. D:\Film database\Backup.
   Het programma vraagt dan of het die map moet aanmaken.
   Tip: kies een plek op een andere schijf of de NAS, dan heb je een reserve als je pc kapot gaat.
+  De 18+ database kan een eigen map krijgen: tabblad 18+, "Map voor de reservekopieen van de 18+
+  database". Leeg = dezelfde map als bij films en series.
 
 Mappen die nog niet bestaan:
   Typ of kies je ergens in het programma een map die nog niet bestaat, dan vraagt het programma altijd
