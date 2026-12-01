@@ -46,7 +46,7 @@ Het hoofdmenu:
 - Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
   repareert kapotte downloads (met par2).
 - Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
-- Films: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
+- Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Database bijwerken  - je mappen doorzoeken en alles bijwerken (doe dit na elke verandering)
     Locaties            - de mappen waar je films staan
@@ -133,7 +133,7 @@ De eerste keer
 - Start het programma niet vanuit een zip-bestand: pak de zip eerst uit (rechtsklik > Alles uitpakken)
   naar een vaste map. Anders worden je instellingen niet bewaard (het programma waarschuwt dan).
 - De database (Filmdatabase.mdb) wordt vanzelf gemaakt, naast het programma.
-- Kies daarna bij Films > Locaties de mappen waar je films staan, en klik op Database bijwerken.
+- Kies daarna bij Films en series > Locaties de mappen waar je films staan, en klik op Database bijwerken.
 
 
 Nieuwe versies (zelf bijwerken)
@@ -272,7 +272,7 @@ Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je 
 - Sorteren: klik bovenaan op een kolom (nog een keer = andersom). Het programma onthoudt dat in de
   opera-database: de lijst staat de volgende keer weer zo, tot je op een andere kolom klikt.
 
-E. Database bewerken (zoals Films > Database bijwerken)
+E. Database bewerken (zoals Films en series > Database bijwerken)
 -------------------------------------------------------
 Bovenaan: Zoeken, en kiezen op Componist, Locatie en Soort (Beeld of Muziek).
 In de lijst: componist, opera, opname, soort, formaat (DVD, ISO, MKV, FLAC ...), grootte, datum,
