@@ -71,6 +71,9 @@ Het hoofdmenu:
 - Instellingen: mappen, programma's, sleutels, Kodi's en de taal.
 - Genres beheren: je eigen genres (mappen bij Films sorteren).
 (Er is ook een Opera-modus, voor opera-opnames in plaats van films: zie "Opera-modus" verderop.)
+Ook zonder Opera-modus kun je bij je opera's: in het hoofdmenu staat de knop "Opera's >" (onderaan
+links). Die opent het operamenu (met Terug kom je weer in het hoofdmenu). Kies de eerste keer bij
+Instellingen > Opera waar de opera-database staat en waar beeld en audio heen moeten.
 
 Het programma verplaatst of hernoemt nooit zomaar iets: je ziet altijd eerst wat er gaat gebeuren,
 en pas als je op de knop klikt (Verplaatsen, Uitvoeren, ...) gebeurt het.
