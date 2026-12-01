@@ -48,6 +48,7 @@ Het hoofdmenu:
 - Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
+    Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
     Database bijwerken  - je mappen doorzoeken en alles bijwerken (doe dit na elke verandering)
     Locaties            - de mappen waar je films staan
     Dubbele uitzoeken   - films die je vaker hebt, met welke versie de beste is
