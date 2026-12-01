@@ -9,8 +9,10 @@ Film database
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
 Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen".
 
-Starten: dubbelklik op "Film database.exe".
-Laat "Film database.exe.config" ernaast staan: daardoor kan het programma ook bij bestanden
+Starten: dubbelklik op "Database.exe".
+(Het programma heette eerst "Film database.exe". Heet het bij jou nog zo, dan krijgt het bij een
+volgende update vanzelf de nieuwe naam. Maak je snelkoppeling daarna opnieuw.)
+Laat "Database.exe.config" ernaast staan: daardoor kan het programma ook bij bestanden
 met een heel lange naam of in heel diepe mappen (meer dan 260 tekens).
 
 De eerste keer starten kan even duren (soms een halve minuut of langer): je virusscanner
@@ -187,14 +189,14 @@ Waar staat wat (te veranderen bij Instellingen, tabblad "Database en NZB's")
 Standaard staan ze allemaal naast het programma.
 
 Een tweede, aparte verzameling bijhouden (bijv. om een stapel gekregen films uit te zoeken)?
-Zet een kopie van Film database.exe in een andere map. Die kopie maakt daar zijn eigen database.
+Zet een kopie van Database.exe in een andere map. Die kopie maakt daar zijn eigen database.
 Zet dan bij Instellingen (tabblad "Database en NZB's", onderaan) het vinkje aan:
 "De instellingen van dit programma apart bewaren". Start het programma opnieuw.
 Vanaf dan heeft die kopie zijn eigen mappen, Kodi's en genres (in de map Instellingen naast het
 programma) en verandert er niets aan de instellingen van je gewone programma.
 Zonder dat vinkje delen alle kopieen op de computer dezelfde instellingen.
 (Je sleutels staan niet in de instellingen maar in de database.)
-Geef je het programma aan iemand anders, geef dan alleen Film database.exe, Lees mij.txt en de map
+Geef je het programma aan iemand anders, geef dan alleen Database.exe, Lees mij.txt en de map
 Reserve (niet je database en niet de map Instellingen).
 
 Opera-modus (een apart programma voor opera's)
@@ -205,7 +207,7 @@ hoofdletters (VERDI, MOZART, PUCCINI ...). Je filmprogramma merkt hier niets van
 
 A. Instellen (een keer)
 -----------------------
-1. Maak een nieuwe map, bijv. "Opera database", en zet daar een kopie van Film database.exe in.
+1. Maak een nieuwe map, bijv. "Opera database", en zet daar een kopie van Database.exe in.
    (Je mag hem hernoemen, bijv. "Opera database.exe".) Gebruik dus NIET je filmprogramma zelf.
    Niet starten vanuit een zip-bestand: eerst uitpakken (rechtsklik > Alles uitpakken).
 2. Start de kopie. De vraag om de TMDb-sleutel komt maar een keer; klik op Nee (voor opera's is die
