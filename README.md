@@ -282,6 +282,9 @@ E. Database bewerken (zoals Films en series > Database bijwerken)
 Bij het openen zoekt het programma meteen in je opera-mappen wat er nieuw is en zet dat erin (met Stoppen
 kun je het afbreken; later opnieuw zoeken kan met de knop Bijwerken). Daarna kun je in de tabel zelf dingen
 veranderen of weghalen.
+Bijwerken werkt ook bij wat er veranderd is: een opname die verplaatst of hernoemd is (precies even groot)
+krijgt in de lijst zijn nieuwe plek (wat je zelf had ingevuld blijft). Wat nergens meer te vinden is, mag na
+een vraag uit de lijst (alleen als de schijf er wel is; een losgekoppelde schijf telt niet).
 Bovenaan: Zoeken, en kiezen op Componist, Locatie en Soort (Beeld of Muziek).
 In de lijst: componist, opera, opname, soort, formaat (DVD, ISO, MKV, FLAC ...), grootte, datum,
 bestand, map en locatie. Klik bovenaan op een kolom om te sorteren (nog een keer = andersom); dat wordt
