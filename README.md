@@ -243,8 +243,7 @@ B. Het menu
 -----------
 Het menu ziet eruit als het filmmenu:
   links:  Opera's sorteren, Afspeelbaar controleren
-  rechts: Opera's, Database bewerken, Database bijwerken, Dubbele opera's beeld, Dubbele opera's geluid,
-          Lijst maken, Instellingen
+  rechts: Opera's, Database bewerken, Dubbele opera's beeld, Dubbele opera's geluid, Lijst maken, Instellingen
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en Dvd naar ISO staan er niet in: die horen bij
 het filmprogramma.)
 
@@ -278,12 +277,11 @@ Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je 
 - Sorteren: klik bovenaan op een kolom (nog een keer = andersom). Het programma onthoudt dat in de
   opera-database: de lijst staat de volgende keer weer zo, tot je op een andere kolom klikt.
 
-E. Database bewerken en Database bijwerken
-------------------------------------------
-Twee knoppen in het operamenu, dezelfde pagina:
-- Database bewerken: alleen de tabel, om zelf iets te veranderen of weg te halen. Er wordt niet gezocht.
-- Database bijwerken: dezelfde tabel, maar het programma begint meteen je mappen te doorzoeken en zet
-  nieuwe opnames erin (zoals Films en series > Database bijwerken). Doe dit na elke verandering.
+E. Database bewerken (zoals Films en series > Database bijwerken)
+-------------------------------------------------------
+Bij het openen zoekt het programma meteen in je opera-mappen wat er nieuw is en zet dat erin (met Stoppen
+kun je het afbreken; later opnieuw zoeken kan met de knop Bijwerken). Daarna kun je in de tabel zelf dingen
+veranderen of weghalen.
 Bovenaan: Zoeken, en kiezen op Componist, Locatie en Soort (Beeld of Muziek).
 In de lijst: componist, opera, opname, soort, formaat (DVD, ISO, MKV, FLAC ...), grootte, datum,
 bestand, map en locatie. Klik bovenaan op een kolom om te sorteren (nog een keer = andersom); dat wordt
