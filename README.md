@@ -287,6 +287,8 @@ krijgt in de lijst zijn nieuwe plek (wat je zelf had ingevuld blijft). Wat nerge
 een vraag uit de lijst (alleen als de schijf er wel is; een losgekoppelde schijf telt niet).
 Daarna krijg je, net als bij films, een venster met wat er gebeurd is: per map hoeveel er gevonden, nieuw
 en verplaatst zijn, en welke opnames nieuw in de database staan.
+(Vanaf versie 2026.12.2 van 14 uur: de getallen per map kloppen; eerder telde de tweede map de eerste
+mee. En de lijst toont meteen alle nieuwe opnames; eerder ontbrak soms de laatste tot de volgende keer.)
 Bovenaan: Zoeken, en kiezen op Componist, Locatie en Soort (Beeld of Muziek).
 In de lijst: componist, opera, opname, soort, formaat (DVD, ISO, MKV, FLAC ...), grootte, datum,
 bestand, map en locatie. Klik bovenaan op een kolom om te sorteren (nog een keer = andersom); dat wordt
@@ -382,5 +384,4 @@ Map Reserve
 
 Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
 Dan moet je hem in je virusscanner toestaan.
-
 ```
