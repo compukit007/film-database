@@ -285,6 +285,8 @@ veranderen of weghalen.
 Bijwerken werkt ook bij wat er veranderd is: een opname die verplaatst of hernoemd is (precies even groot)
 krijgt in de lijst zijn nieuwe plek (wat je zelf had ingevuld blijft). Wat nergens meer te vinden is, mag na
 een vraag uit de lijst (alleen als de schijf er wel is; een losgekoppelde schijf telt niet).
+Daarna krijg je, net als bij films, een venster met wat er gebeurd is: per map hoeveel er gevonden, nieuw
+en verplaatst zijn, en welke opnames nieuw in de database staan.
 Bovenaan: Zoeken, en kiezen op Componist, Locatie en Soort (Beeld of Muziek).
 In de lijst: componist, opera, opname, soort, formaat (DVD, ISO, MKV, FLAC ...), grootte, datum,
 bestand, map en locatie. Klik bovenaan op een kolom om te sorteren (nog een keer = andersom); dat wordt
