@@ -126,6 +126,10 @@ Herkennen (afleveringen van een serie)
   nooit twee bestanden dezelfde aflevering.
 - Na "Dit is het" en na "Als extra zetten" gaat het programma meteen naar de volgende regel, zodat
   je snel verder kunt (bijv. een rij extra's na elkaar: steeds alleen op "Als extra zetten" klikken).
+- Zoek TMDb-nummer (achter "Zoek titel"): typ het nummer van een serie bij TMDb (bijv. 22743) of plak
+  de link van TMDb. Die serie komt bovenaan bij "Zoeken in deze series" en bij "Of als extra bij".
+  Ook in de andere zoekvakken (Andere film/serie kiezen, Niet gevonden, Films sorteren) kun je
+  "film 603", "tv 22743" of een link van TMDb typen.
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
   een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
   Nee = die overslaan.
