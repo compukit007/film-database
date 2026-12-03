@@ -1,6 +1,6 @@
 # Film database
 
-Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
+Download de nieuwste versie bij **Releases** (rechts). Hieronder de Lees mij.
 
 ```
 Film database
@@ -135,6 +135,12 @@ Herkennen (afleveringen van een serie)
   Nee = die overslaan.
 - Is de nieuwe naam van een bestand al bezet, dan verandert er niets aan dat bestand (ook niet in
   de database) en zie je dat in het overzicht.
+- Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
+  herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven. Handig als je
+  database verbeterd is (zelf of door een AI) maar de bestanden nog de oude naam hebben. Eerst zie je
+  een lijst; afleveringen waar de oude naam een ander nummer of een heel andere titel heeft staan bij
+  "Controleren" zonder vinkje. Ondertitels gaan mee, de database wordt meteen bijgewerkt, en terug kan
+  met "Vorige keer terugzetten".
 
 
 De eerste keer
