@@ -2,8 +2,7 @@
 
 Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
 
-```
-Film database
+```nFilm database
 =============
 
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
@@ -41,6 +40,8 @@ Het hoofdmenu:
 - Rar's uitpakken: pakt downloads uit met die bewaarde wachtwoorden.
 - Films sorteren: zet nieuwe films in genremappen (Actie, Komedie, ...). Heb je de film al,
   dan zegt hij dat (en of de nieuwe beter is). Een verzameling wordt per film bekeken.
+  Een map met genummerde afleveringen zonder S01E01 ("Legende van de Bokkerijders 01", "... 02")
+  zoekt hij ook bij de series van TMDb op (vanaf versie 2026.12.3).
 - Afspeelbaar controleren: kijkt of de Chromecast/Kodi de films in een map kan afspelen.
   Zo niet, dan kun je ze apart zetten om om te zetten.
 - Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
@@ -384,4 +385,4 @@ Map Reserve
 
 Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
 Dan moet je hem in je virusscanner toestaan.
-```
+```n
