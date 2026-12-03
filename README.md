@@ -79,7 +79,8 @@ Het hoofdmenu:
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
 - Instellingen: mappen, programma's, sleutels, Kodi's en de taal.
   Weergave (onderaan bij Instellingen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
-  van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.)
+  van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
+  ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
   veranderd hebt. Bestaat de map van de database niet, dan zegt het dat in het Nederlands.)
 - Genres beheren: je eigen genres (mappen bij Films sorteren).
