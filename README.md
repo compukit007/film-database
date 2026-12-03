@@ -40,8 +40,10 @@ Het hoofdmenu:
 - Rar's uitpakken: pakt downloads uit met die bewaarde wachtwoorden.
 - Films sorteren: zet nieuwe films in genremappen (Actie, Komedie, ...). Heb je de film al,
   dan zegt hij dat (en of de nieuwe beter is). Een verzameling wordt per film bekeken.
-  Een map met genummerde afleveringen zonder S01E01 ("Legende van de Bokkerijders 01", "... 02")
-  zoekt hij ook bij de series van TMDb op (vanaf versie 2026.12.3).
+  Een map met meerdere bestanden zonder S01E01 erin: elk bestand wordt bij TMDb nagekeken. Zijn het
+  geen films, dan zoekt hij de map bij de series van TMDb op. Passen de bestanden bij die serie (de
+  serienaam, een nummer of de naam van een aflevering staat erin), dan wordt het als serie gesorteerd
+  (vanaf versie 2026.12.3). Kent TMDb de serie niet, kies hem dan zelf bij "Gevonden film".
 - Afspeelbaar controleren: kijkt of de Chromecast/Kodi de films in een map kan afspelen.
   Zo niet, dan kun je ze apart zetten om om te zetten.
 - Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
