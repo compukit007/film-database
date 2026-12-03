@@ -134,8 +134,10 @@ Herkennen (afleveringen van een serie)
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
   een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
   Nee = die overslaan.
-- Is de nieuwe naam van een bestand al bezet, dan verandert er niets aan dat bestand (ook niet in
-  de database) en zie je dat in het overzicht.
+- Is de nieuwe naam van een bestand al bezet (dezelfde aflevering, een andere versie), dan gaat het
+  bestand met de goede naam naar de submap "Dubbel". Kijk daarna bij Dubbele series welke je houdt.
+  (Vanaf versie 2026.12.3 van 23 uur; eerder bleef zo'n bestand bij een aflevering met een titel
+  gewoon met zijn oude naam staan.)
 - Donkere weergave: de tabbladen (bijv. bij Instellingen) en de keuzelijsten (bijv. Taal en Weergave)
   zijn nu ook donker, zonder witte randen, en een vinkje dat uit staat (kan niet) heeft gewoon
   lichtgrijze tekst.
