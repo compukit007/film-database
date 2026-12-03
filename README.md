@@ -2,11 +2,14 @@
 
 Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
 
-```nFilm database
+```
+Film database
 =============
 
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
-Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen".
+Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen". Vanaf versie 2026.12.3 staat elk onderdeel
+erin, met uitleg en plaatjes (ook downloads, dubbele films en series, Alles op zijn plek, Films die ik
+mis, Lijst vergelijken, Bewerken, Reeksen bij elkaar, Genres beheren en 18+).
 
 Starten: dubbelklik op "Database.exe".
 (Het programma heette eerst "Film database.exe". Heet het bij jou nog zo, dan krijgt het bij een
@@ -387,4 +390,5 @@ Map Reserve
 
 Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
 Dan moet je hem in je virusscanner toestaan.
-```n
+
+```
