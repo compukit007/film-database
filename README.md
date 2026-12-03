@@ -124,6 +124,8 @@ Herkennen (afleveringen van een serie)
   een map met de goede naam en zet die twee erin.
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
   nooit twee bestanden dezelfde aflevering.
+- Na "Dit is het" en na "Als extra zetten" gaat het programma meteen naar de volgende regel, zodat
+  je snel verder kunt (bijv. een rij extra's na elkaar: steeds alleen op "Als extra zetten" klikken).
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
   een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
   Nee = die overslaan.
