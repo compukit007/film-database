@@ -276,7 +276,7 @@ A. Instellen (een keer)
 B. Het menu
 -----------
 Het menu ziet eruit als het filmmenu:
-  links:  Opera's sorteren, Afspeelbaar controleren
+  links:  Opera's sorteren, Afspeelbaar controleren, Locaties (de mappen waar hij naar opnames zoekt)
   rechts: Opera's, Database bewerken, Dubbele opera's beeld, Dubbele opera's geluid, Lijst maken, Instellingen
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en Dvd naar ISO staan er niet in: die horen bij
 het filmprogramma.)
