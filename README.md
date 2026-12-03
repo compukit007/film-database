@@ -136,8 +136,9 @@ Herkennen (afleveringen van een serie)
   Nee = die overslaan.
 - Is de nieuwe naam van een bestand al bezet, dan verandert er niets aan dat bestand (ook niet in
   de database) en zie je dat in het overzicht.
-- Donkere weergave: geen witte rand meer om de tabbladen (bijv. bij Instellingen), en een vinkje dat
-  uit staat (kan niet) heeft gewoon lichtgrijze tekst.
+- Donkere weergave: de tabbladen (bijv. bij Instellingen) en de keuzelijsten (bijv. Taal en Weergave)
+  zijn nu ook donker, zonder witte randen, en een vinkje dat uit staat (kan niet) heeft gewoon
+  lichtgrijze tekst.
 - Locaties > Andere map...: staan de films van een locatie nu in een andere map of op een andere schijf
   (of zet je de database op een andere computer)? Kies de nieuwe map; alle gegevens blijven bewaard.
   Daarna Database bijwerken. (Niet Verwijderen en opnieuw Toevoegen: dan ben je je gegevens kwijt.)
