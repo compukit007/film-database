@@ -135,6 +135,9 @@ Herkennen (afleveringen van een serie)
   Nee = die overslaan.
 - Is de nieuwe naam van een bestand al bezet, dan verandert er niets aan dat bestand (ook niet in
   de database) en zie je dat in het overzicht.
+- Locaties > Andere map...: staan de films van een locatie nu in een andere map of op een andere schijf
+  (of zet je de database op een andere computer)? Kies de nieuwe map; alle gegevens blijven bewaard.
+  Daarna Database bijwerken. (Niet Verwijderen en opnieuw Toevoegen: dan ben je je gegevens kwijt.)
 - Ga je na Serie herkennen terug naar het overzicht van de series, dan blijft de lijst staan waar hij
   stond (hij springt niet meer terug naar boven).
 - Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
