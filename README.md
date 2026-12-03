@@ -135,6 +135,8 @@ Herkennen (afleveringen van een serie)
   Nee = die overslaan.
 - Is de nieuwe naam van een bestand al bezet, dan verandert er niets aan dat bestand (ook niet in
   de database) en zie je dat in het overzicht.
+- Ga je na Serie herkennen terug naar het overzicht van de series, dan blijft de lijst staan waar hij
+  stond (hij springt niet meer terug naar boven).
 - Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
   herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven. Handig als je
   database verbeterd is (zelf of door een AI) maar de bestanden nog de oude naam hebben. Eerst zie je
