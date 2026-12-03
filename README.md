@@ -138,7 +138,9 @@ Herkennen (afleveringen van een serie)
 - Ga je na Serie herkennen terug naar het overzicht van de series, dan blijft de lijst staan waar hij
   stond (hij springt niet meer terug naar boven).
 - Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
-  herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven. Handig als je
+  herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven, en als je wilt
+  ook bij elkaar in de goede map zetten: "Cheers (1982)\Seizoen 09\Cheers (1982) - S09E24 - Home Malone.mkv"
+  (per schijf; lege mappen gaan weg, extra's blijven staan). Handig als je
   database verbeterd is (zelf of door een AI) maar de bestanden nog de oude naam hebben. Eerst zie je
   een lijst; afleveringen waar de oude naam een ander nummer of een heel andere titel heeft staan bij
   "Controleren" zonder vinkje. Ondertitels gaan mee, de database wordt meteen bijgewerkt, en terug kan
