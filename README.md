@@ -87,7 +87,8 @@ Het hoofdmenu:
 (Er is ook een Opera-modus, voor opera-opnames in plaats van films: zie "Opera-modus" verderop.)
 Ook zonder Opera-modus kun je bij je opera's: in het hoofdmenu staat de knop "Opera's >" (onderaan
 links). Die opent het operamenu (met Terug kom je weer in het hoofdmenu). Kies de eerste keer bij
-Instellingen > Opera waar de opera-database staat en waar beeld en audio heen moeten.
+Instellingen > Opera (achter 18+) waar de opera-database staat, en bij Opera's sorteren > Doelmappen...
+waar beeld en audio heen moeten.
 
 Het programma verplaatst of hernoemt nooit zomaar iets: je ziet altijd eerst wat er gaat gebeuren,
 en pas als je op de knop klikt (Verplaatsen, Uitvoeren, ...) gebeurt het.
@@ -246,15 +247,8 @@ A. Instellen (een keer)
 3. Ga naar Instellingen, tabblad "Database en NZB's", en zet onderaan het vinkje aan:
    "De instellingen van dit programma apart bewaren". Klik op OK, sluit het programma en start het
    opnieuw. (Naast het programma staat nu een map Instellingen.)
-4. Ga naar Instellingen, tabblad "Opera":
+4. Ga naar Instellingen, tabblad "Opera" (achter 18+):
    - Vinkje "Opera-modus" aan.
-   - Map voor beeld: waar de opnames met beeld heen moeten (bijv. O:\BEELD).
-     Daaronder komen vanzelf de mappen DVD, ISO, MKV, MP4 ... met daarin de componisten.
-   - Map voor audio: waar de muziek heen moet (bijv. O:\AUDIO).
-     Daaronder komen vanzelf de mappen FLAC, MP3 ... met daarin de componisten.
-   - "Opnames verplaatsen naar de componistmappen":
-       aan = het programma zet de opnames op hun plek, bijv. O:\BEELD\MKV\VERDI\... en O:\AUDIO\FLAC\VERDI\...
-       uit = de bestanden blijven staan waar ze staan en komen alleen in de database.
    - Onderaan (mag leeg blijven):
        De opera-database: waar het databasebestand staat (standaard Operadatabase.mdb naast het programma).
        Typ je alleen een naam (bijv. opera database.mdb), dan komt hij naast het programma. Op een andere
@@ -264,6 +258,15 @@ A. Instellen (een keer)
    Bij OK maakt het programma de opera-database meteen op de gekozen plek. Had je al een opera-database
    op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
    Klik op OK, sluit het programma en start het opnieuw. Het menu heet dan "Wat wil je doen? (opera)".
+5. Kies waar de opnames heen moeten, net als de locaties bij de films in het menu zelf:
+   Opera's sorteren > Doelmappen...
+   - Map voor beeld: waar de opnames met beeld heen moeten (bijv. O:\BEELD).
+     Daaronder komen vanzelf de mappen DVD, ISO, MKV, MP4 ... met daarin de componisten.
+   - Map voor audio: waar de muziek heen moet (bijv. O:\AUDIO).
+     Daaronder komen vanzelf de mappen FLAC, MP3 ... met daarin de componisten.
+   - "Opnames verplaatsen naar de componistmappen":
+       aan = het programma zet de opnames op hun plek, bijv. O:\BEELD\MKV\VERDI\... en O:\AUDIO\FLAC\VERDI\...
+       uit = de bestanden blijven staan waar ze staan en komen alleen in de database.
 
 B. Het menu
 -----------
