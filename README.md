@@ -1,6 +1,6 @@
 # Film database
 
-Download de nieuwste versie bij **Releases** (rechts). Hieronder de Lees mij.
+Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
 
 ```
 Film database
