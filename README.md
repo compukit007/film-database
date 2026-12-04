@@ -58,6 +58,9 @@ Het hoofdmenu:
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
+                          Andere film of serie kiezen... (de knop heette eerst Andere film kiezen):
+                          kies met Ctrl of Shift meer films tegelijk, dan zoek je maar een keer en worden
+                          ze allemaal aan die film gekoppeld (of afleveringen van die serie).
     Database bijwerken  - je mappen doorzoeken en alles bijwerken (doe dit na elke verandering)
     Locaties            - de mappen waar je films staan
     Dubbele uitzoeken   - films die je vaker hebt, met welke versie de beste is
