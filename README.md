@@ -51,6 +51,9 @@ Het hoofdmenu:
   Zo niet, dan kun je ze apart zetten om om te zetten.
 - Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
   repareert kapotte downloads (met par2).
+  Na het herstellen gaan alleen de par2-bestanden en bestanden met een echte rommelnaam (zonder
+  extensie) naar de prullenbak. (Vanaf versie 2026.12.4: eerder konden ook gewone bestanden die niet in
+  de par2 stonden, zoals .vob of .m2v, mee weggegooid worden.)
 - Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
