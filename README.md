@@ -166,7 +166,8 @@ Herkennen (afleveringen van een serie)
   op de knop zie je eerst een venster met uitleg en een voorbeeld; daar kies je alleen de naam, of
   naam en map, en klik je op Lijst maken... Daarna zie je
   een lijst; afleveringen waar de oude naam een ander nummer of een heel andere titel heeft staan bij
-  "Controleren" zonder vinkje. Ondertitels gaan mee, de database wordt meteen bijgewerkt, en terug kan
+  "Controleren" zonder vinkje (geen nummer in de oude naam maar wel dezelfde titel, zoals
+  "9. De ontvoering", is genoeg: die staat gewoon bij Te doen). Ondertitels gaan mee, de database wordt meteen bijgewerkt, en terug kan
   met "Vorige keer terugzetten".
 
 
