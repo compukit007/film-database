@@ -377,6 +377,9 @@ F. Reservekopieen en de opera-lijst
   de prullenbak.
 - Instellingen, tabblad Opera, "Opera-lijst bijwerken": haalt de nieuwste lijst met opera's en hun
   componisten op bij Wikidata (gratis, duurt een paar minuten). Hoeft niet: er zit al een lijst in.
+  Vanaf versie 2026.12.4 haalt het programma (in de opera-modus) ook vanzelf om de 30 dagen de nieuwste
+  lijst op, op de achtergrond. Lukt dat niet (geen internet), dan blijft de oude lijst en probeert hij
+  het de volgende dag opnieuw.
 - Gaat er iets mis, dan zegt de melding waar het gebeurde. Dat staat ook in "opera fouten.txt" in de
   map Instellingen; stuur dat bestand mee als je om hulp vraagt.
 
