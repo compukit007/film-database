@@ -56,7 +56,8 @@ Het hoofdmenu:
   de par2 stonden, zoals .vob of .m2v, mee weggegooid worden.)
 - Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
 - MP4 naar MKV (vanaf versie 2026.12.4): zet mp4's in een mkv; beeld en geluid blijven precies hetzelfde,
-  ondertitels naast de film gaan mee. Staat MKVToolNix (gratis) er nog niet op, dan vraagt het programma
+  ondertitels naast de film gaan mee. De mkv komt in de map bij "MKV opslaan in" (leeg = naast de mp4).
+  Staat MKVToolNix (gratis) er nog niet op, dan vraagt het programma
   of het geinstalleerd mag worden (via winget van Windows; staat winget nog uit, dan zet het programma
   het eerst aan). Met het vinkje gaat de mp4 daarna naar de
   prullenbak (alleen als de mkv gecontroleerd is) en staat de film als mkv in de database.
