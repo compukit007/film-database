@@ -3,6 +3,7 @@
 Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
 
 ```nFilm database
+Film database
 =============
 
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
@@ -131,6 +132,9 @@ Herkennen (afleveringen van een serie)
   Staan er twee titels in de naam met " - " of " _ " ertussen ("S01E02 - The Big Face Off - Skeletons in
   the Closet"), dan ziet het programma dat meestal zelf.
   Bij drie of meer afleveringen krijgt het bestand alleen de nummers in de naam (S01E01-E05).
+- Een dvd met afleveringen uit meer seizoenen: typ ze achter elkaar, bijv. s1 e1-5 s3 e5. Het bestand
+  krijgt dan "S01E01-E05+S03E05" in de naam en telt mee bij beide seizoenen. Dat kan ook zonder
+  Serie herkennen: zet het zo in de naam en doe Database bijwerken, of vul het in bij Zelf invullen.
 - Een dvd-map (met VIDEO_TS of BDMV erin): met "Ook de naam goedzetten" krijgt de map zelf de goede
   naam, bijv. "Alfred J. Kwak (1989) - S01E01-E13". Wat erin staat blijft zoals het is.
   Staan VIDEO_TS en AUDIO_TS los tussen andere bestanden (zonder eigen map), dan maakt het programma
