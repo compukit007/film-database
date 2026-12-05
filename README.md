@@ -2,8 +2,7 @@
 
 Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
 
-```
-Film database
+```nFilm database
 =============
 
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
@@ -47,6 +46,7 @@ Het hoofdmenu:
   geen films, dan zoekt hij de map bij de series van TMDb op. Passen de bestanden bij die serie (de
   serienaam, een nummer of de naam van een aflevering staat erin), dan wordt het als serie gesorteerd
   (vanaf versie 2026.12.3). Kent TMDb de serie niet, kies hem dan zelf bij "Gevonden film".
+  Bij "Sorteren naar" kies je waar de genremappen komen (leeg = in de map met films zelf).
 - Afspeelbaar controleren: kijkt of de Chromecast/Kodi de films in een map kan afspelen.
   Zo niet, dan kun je ze apart zetten om om te zetten.
 - Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
@@ -169,6 +169,8 @@ Herkennen (afleveringen van een serie)
   "Controleren" zonder vinkje (geen nummer in de oude naam maar wel dezelfde titel, zoals
   "9. De ontvoering", is genoeg: die staat gewoon bij Te doen). Ondertitels gaan mee, de database wordt meteen bijgewerkt, en terug kan
   met "Vorige keer terugzetten".
+  Weet je zeker dat de database goed is? Kies dan de lijst "Controleren" en klik op Alles aan: dan
+  worden die ook allemaal aangevinkt.
 
 
 De eerste keer
@@ -436,5 +438,4 @@ Map Reserve
 
 Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
 Dan moet je hem in je virusscanner toestaan.
-
 ```
