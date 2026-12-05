@@ -161,7 +161,8 @@ Herkennen (afleveringen van een serie)
 - Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
   herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven, en als je wilt
   ook bij elkaar in de goede map zetten: "Cheers (1982)\Seizoen 09\Cheers (1982) - S09E24 - Home Malone.mkv"
-  (per schijf; lege mappen gaan weg, extra's blijven staan). Handig als je
+  (per schijf; lege mappen gaan weg, extra's blijven staan). Heeft een seizoen bij TMDb een eigen
+  naam, dan komt die erbij: "Bassie & Adriaan (1978)\Seizoen 01 - De Plaaggeest". Handig als je
   database verbeterd is (zelf of door een AI) maar de bestanden nog de oude naam hebben. Na een klik
   op de knop zie je eerst een venster met uitleg en een voorbeeld; daar kies je alleen de naam, of
   naam en map, en klik je op Lijst maken... Daarna zie je
