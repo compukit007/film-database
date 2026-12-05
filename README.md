@@ -319,7 +319,12 @@ C. Opera's sorteren (opnames zoeken en in de database zetten)
    Wat waarheen verplaatst is, staat in "opera verplaatst.txt" in de map Instellingen.
 Tip: probeer het de eerste keer op een map met verplaatsen uit, dan zie je of de componisten kloppen.
 Let op: Johann Strauss en Richard Strauss komen allebei in de map STRAUSS.
-
+Concerten, ballet en operette: elke opname heeft een Genre (Opera, Concert, Ballet, Operette, of typ
+zelf iets). Een concert wordt herkend aan woorden als Neujahrskonzert, Nieuwjaarsconcert, concert,
+symfonie, requiem en gala. Klopt het niet, klik dan op het vak Genre en typ het goede.
+Een concert gaat naar MKV\CONCERTEN\<COMPONIST>\...; met verschillende componisten (Nieuwjaarsconcert)
+naar een map met de naam van het concert: MKV\CONCERTEN\Neujahrskonzert 2020. Ballet gaat naar BALLET.
+In de lijst Opera's kies je bovenaan het Genre (Alles, Opera, Concert ...).
 D. Opera's (je verzameling bekijken)
 ------------------------------------
 Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je bovenaan.
