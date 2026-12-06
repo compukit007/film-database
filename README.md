@@ -281,6 +281,9 @@ A. Instellen (een keer)
        Typ je alleen een naam (bijv. opera database.mdb), dan komt hij naast het programma. Op een andere
        plek: typ de hele plek (bijv. F:\Opera\opera database.mdb) of gebruik Bladeren.
        Map voor de reservekopieen (standaard de map "Database backup" naast de database).
+       De concert-database (standaard Concertdatabase.mdb naast de opera-database) en de map voor
+       zijn reservekopieen (standaard dezelfde als bij de opera's). Zet je de concert-database op een
+       nieuwe plek, dan vraagt het programma of je huidige concerten mee moeten (kopieren).
    Bestaat een map nog niet, dan vraagt het programma of het hem moet aanmaken.
    Bij OK maakt het programma de opera-database meteen op de gekozen plek. Had je al een opera-database
    op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
