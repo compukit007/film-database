@@ -5,6 +5,8 @@ Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Ha
 ```nFilm database
 Film database
 =============
+(c) 2026 Compukit. Alle rechten voorbehouden. Gratis voor eigen gebruik; niet aanpassen, verkopen of
+als eigen werk verspreiden.
 
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
 Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen". Vanaf versie 2026.12.3 staat elk onderdeel
