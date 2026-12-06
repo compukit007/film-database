@@ -284,6 +284,7 @@ A. Instellen (een keer)
        De concert-database (standaard Concertdatabase.mdb naast de opera-database) en de map voor
        zijn reservekopieen (standaard dezelfde als bij de opera's). Zet je de concert-database op een
        nieuwe plek, dan vraagt het programma of je huidige concerten mee moeten (kopieren).
+       Ook bij de concert-database staat de knop "Menu's voor Access..." (dezelfde menu's als bij opera).
    Bestaat een map nog niet, dan vraagt het programma of het hem moet aanmaken.
    Bij OK maakt het programma de opera-database meteen op de gekozen plek. Had je al een opera-database
    op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
