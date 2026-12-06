@@ -63,8 +63,9 @@ Het hoofdmenu:
     BDMV). Windows opent de ISO zelf en alles wordt gekopieerd en gecontroleerd; geen extra programma
     nodig. De map komt in "Dvd-map in" (leeg = naast de ISO). Met het vinkje gaat de ISO daarna naar de
     prullenbak. Daarna: Films en series > Database bijwerken.
-  MP4 naar MKV: zet mp4's in een mkv; beeld en geluid blijven precies hetzelfde,
-  ondertitels naast de film gaan mee. De mkv komt in de map bij "MKV opslaan in" (leeg = naast de mp4).
+  MP4/AVI naar MKV: zet mp4's en avi's in een mkv; beeld en geluid blijven precies hetzelfde,
+  ondertitels naast de film gaan mee. De mkv komt in de map bij "MKV opslaan in" (leeg = naast de film).
+  (Een avi die de Chromecast niet afspeelt, speelt hij als mkv meestal ook niet af: het beeld blijft hetzelfde.)
   Staat MKVToolNix (gratis) er nog niet op, dan vraagt het programma
   of het geinstalleerd mag worden (via winget van Windows; staat winget nog uit, dan zet het programma
   het eerst aan). Met het vinkje gaat de mp4 daarna naar de
@@ -73,6 +74,10 @@ Het hoofdmenu:
     mag worden, net als MKVToolNix). Ondertitels als tekst (srt) gaan mee; ondertitels als plaatje (van
     een dvd of blu-ray) kunnen niet in een mp4 en vallen weg. Met het vinkje gaat de mkv daarna naar de
     prullenbak (alleen als de mp4 gecontroleerd is) en staat de film als mp4 in de database.
+  MKV naar AVI: zet een mkv weer in een avi (met FFmpeg). Alleen als beeld en geluid in een avi passen,
+    zoals DivX/XviD met mp3 of ac3; anders wordt die mkv overgeslagen (bijv. HEVC/x265). Ondertitels als
+    tekst komen als .srt naast de avi. Met het vinkje gaat de mkv daarna naar de prullenbak (alleen als de
+    avi gecontroleerd is) en staat de film als avi in de database.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
