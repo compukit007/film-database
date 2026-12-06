@@ -110,8 +110,10 @@ Het hoofdmenu:
   Weergave (onderaan bij Instellingen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
-  Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot) en de
-  feestversiering in de balk aan of uit. Werkt na opnieuw starten (het programma vraagt dat meteen).
+  Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot), de
+  feestversiering in de balk aan of uit, en het vinkje "De instellingen van dit programma apart bewaren".
+  Tabblad Films en series: de database en de map voor de reservekopieen.
+  Tabblad Downloads: ook de map met de nieuwe NZB's en de map waar ze daarna heen gaan. Werkt na opnieuw starten (het programma vraagt dat meteen).
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
   veranderd hebt. Bestaat de map van de database niet, dan zegt het dat in het Nederlands.)
 - Genres beheren: je eigen genres (mappen bij Films sorteren).
@@ -261,8 +263,8 @@ ThePornDB-sleutel aanvragen (alleen nodig voor de 18+ films)
 Deel je sleutels niet met anderen: iedereen maakt zijn eigen (gratis) sleutel.
 
 
-Waar staat wat (te veranderen bij Instellingen, tabblad "Database en NZB's")
---------------------------------------------------------------------------
+Waar staat wat (te veranderen bij Instellingen, tabblad "Films en series")
+----------------------------------------------------------------------
 - Filmdatabase.mdb: de gewone database (films, series, NZB-wachtwoorden, je sleutels)
 - Filmdatabase 18+.mdb: de aparte database voor de 18+ films
 - Database backup: reservekopieen van de databases (de nieuwste 5 per database blijven)
@@ -270,7 +272,7 @@ Standaard staan ze allemaal naast het programma.
 
 Een tweede, aparte verzameling bijhouden (bijv. om een stapel gekregen films uit te zoeken)?
 Zet een kopie van Database.exe in een andere map. Die kopie maakt daar zijn eigen database.
-Zet dan bij Instellingen (tabblad "Database en NZB's", onderaan) het vinkje aan:
+Zet dan bij Instellingen (tabblad "Algemeen") het vinkje aan:
 "De instellingen van dit programma apart bewaren". Start het programma opnieuw.
 Vanaf dan heeft die kopie zijn eigen mappen, Kodi's en genres (in de map Instellingen naast het
 programma) en verandert er niets aan de instellingen van je gewone programma.
@@ -292,7 +294,7 @@ A. Instellen (een keer)
    Niet starten vanuit een zip-bestand: eerst uitpakken (rechtsklik > Alles uitpakken).
 2. Start de kopie. De vraag om de TMDb-sleutel komt maar een keer; klik op Nee (voor opera's is die
    sleutel niet nodig).
-3. Ga naar Instellingen, tabblad "Database en NZB's", en zet onderaan het vinkje aan:
+3. Ga naar Instellingen, tabblad "Algemeen", en zet het vinkje aan:
    "De instellingen van dit programma apart bewaren". Klik op OK, sluit het programma en start het
    opnieuw. (Naast het programma staat nu een map Instellingen.)
 4. Ga naar Instellingen, tabblad "Opera" (achter 18+):
@@ -440,7 +442,7 @@ F. Reservekopieen en de opera-lijst
 
 LET OP - de twee databases niet omwisselen!
   Bij Instellingen zijn er twee vakken: "Database met de films en de wachtwoorden" (tabblad
-  Database en NZB's) en "Database met de 18+ films" (tabblad 18+).
+  Films en series) en "Database met de 18+ films" (tabblad 18+).
   Vul bij het gewone vak altijd het gewone bestand in (Filmdatabase.mdb) en bij het 18+ vak
   altijd het 18+ bestand (Filmdatabase 18+.mdb). Kies je per ongeluk het verkeerde bestand
   (of twee keer hetzelfde), dan komen je gewone films en je 18+ films door elkaar in een database
