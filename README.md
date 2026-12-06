@@ -96,7 +96,7 @@ Het hoofdmenu:
   Weergave (onderaan bij Instellingen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
-  Tabblad Algemeen: de lettergrootte van het hele programma (Klein tot Extra groot) en de
+  Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot) en de
   feestversiering in de balk aan of uit. Werkt na opnieuw starten (het programma vraagt dat meteen).
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
   veranderd hebt. Bestaat de map van de database niet, dan zegt het dat in het Nederlands.)
@@ -285,7 +285,7 @@ A. Instellen (een keer)
        Typ je alleen een naam (bijv. opera database.mdb), dan komt hij naast het programma. Op een andere
        plek: typ de hele plek (bijv. F:\Opera\opera database.mdb) of gebruik Bladeren.
        Map voor de reservekopieen (standaard de map "Database backup" naast de database).
-   Op het tabblad "Concerten" (ernaast; de knop Instellingen... in het menu Concerten opent het meteen):
+   Op het tabblad "Concerten" (ernaast):
        De concert-database (standaard Concertdatabase.mdb naast de opera-database) en de map voor
        zijn reservekopieen (standaard dezelfde als bij de opera's). Zet je de concert-database op een
        nieuwe plek, dan vraagt het programma of je huidige concerten mee moeten (kopieren). Is er nog
@@ -335,8 +335,9 @@ symfonie, requiem en gala. Klopt het niet, klik dan op het vak Genre en typ het 
 Een concert gaat naar MKV\CONCERTEN\<COMPONIST>\...; met verschillende componisten (Nieuwjaarsconcert)
 naar een map met de naam van het concert: MKV\CONCERTEN\Neujahrskonzert 2020. Ballet gaat naar BALLET.
 In de lijst Opera's kies je bovenaan het Genre (Alles, Opera, Concert ...).
-Concerten apart: knop Concerten in het hoofdmenu (of het operamenu). Dezelfde knoppen als bij Opera,
-met een eigen database (Concertdatabase.mdb, naast de opera-database) en eigen doelmappen en zoekmappen.
+Concerten apart: knop Concerten in het hoofdmenu (of het operamenu). Dezelfde knoppen als bij Opera (behalve
+Instellingen: die staat in het hoofdmenu), met een eigen database (Concertdatabase.mdb, naast de
+opera-database) en eigen doelmappen en zoekmappen.
 De eerste keer vraagt het programma of de concerten uit de opera-database mee moeten verhuizen.
 Lijst maken bij Concerten: de kolom Opera heet daar Titel, het bestand heet Concertlijst.
 D. Opera's (je verzameling bekijken)
