@@ -117,8 +117,7 @@ Het hoofdmenu:
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
   veranderd hebt. Bestaat de map van de database niet, dan zegt het dat in het Nederlands.)
 - Genres beheren: je eigen genres (mappen bij Films sorteren).
-(Er is ook een Opera-modus, voor opera-opnames in plaats van films: zie "Opera-modus" verderop.)
-Ook zonder Opera-modus kun je bij je opera's: in het hoofdmenu staat de knop "Opera's >" (onderaan
+Je opera's: in het hoofdmenu staat de knop "Opera's >" (onderaan
 links). Die opent het operamenu (met Terug kom je weer in het hoofdmenu). Kies de eerste keer bij
 Instellingen > Opera (achter 18+) waar de opera-database staat, en bij Opera's sorteren > Doelmappen...
 waar beeld en audio heen moeten.
@@ -281,25 +280,18 @@ Zonder dat vinkje delen alle kopieen op de computer dezelfde instellingen.
 Geef je het programma aan iemand anders, geef dan alleen Database.exe, Lees mij.txt en de map
 Reserve (niet je database en niet de map Instellingen).
 
-Opera-modus (een apart programma voor opera's)
-==============================================
-Het programma kan ook opera-opnames bijhouden en sorteren in plaats van films: beeld (dvd, iso, mkv,
-mp4) en muziek (flac, mp3). Alles wordt per componist gesorteerd, in mappen met de achternaam in
-hoofdletters (VERDI, MOZART, PUCCINI ...). Je filmprogramma merkt hier niets van.
+Opera's (knop "Opera's >" in het hoofdmenu)
+===========================================
+Het programma kan ook opera-opnames bijhouden en sorteren: beeld (dvd, iso, mkv, mp4) en muziek
+(flac, mp3). Alles wordt per componist gesorteerd, in mappen met de achternaam in hoofdletters
+(VERDI, MOZART, PUCCINI ...). De opera's hebben een eigen database; je films merken hier niets van.
+(Vroeger was er ook een Opera-modus: een apart programma alleen voor opera's. Die is weg sinds
+versie 2026.12.6, want alles zit nu in het operamenu. Had je zo'n aparte kopie, dan is dat nu een
+gewoon programma met de knop "Opera's >".)
 
 A. Instellen (een keer)
 -----------------------
-1. Maak een nieuwe map, bijv. "Opera database", en zet daar een kopie van Database.exe in.
-   (Je mag hem hernoemen, bijv. "Opera database.exe".) Gebruik dus NIET je filmprogramma zelf.
-   Niet starten vanuit een zip-bestand: eerst uitpakken (rechtsklik > Alles uitpakken).
-2. Start de kopie. De vraag om de TMDb-sleutel komt maar een keer; klik op Nee (voor opera's is die
-   sleutel niet nodig).
-3. Ga naar Instellingen, tabblad "Algemeen", en zet het vinkje aan:
-   "De instellingen van dit programma apart bewaren". Klik op OK, sluit het programma en start het
-   opnieuw. (Naast het programma staat nu een map Instellingen.)
-4. Ga naar Instellingen, tabblad "Opera" (achter 18+):
-   - Vinkje "Opera-modus" aan.
-   - Onderaan (mag leeg blijven):
+1. Ga naar Instellingen, tabblad "Opera" (achter 18+). Daar staat (mag leeg blijven):
        De opera-database: waar het databasebestand staat (standaard Operadatabase.mdb naast het programma).
        Typ je alleen een naam (bijv. opera database.mdb), dan komt hij naast het programma. Op een andere
        plek: typ de hele plek (bijv. F:\Opera\opera database.mdb) of gebruik Bladeren.
@@ -311,10 +303,9 @@ A. Instellen (een keer)
        geen concert-database, dan maakt het programma hem bij OK meteen op de gekozen plek.
        Ook bij de concert-database staat de knop "Menu's voor Access..." (dezelfde menu's als bij opera).
    Bestaat een map nog niet, dan vraagt het programma of het hem moet aanmaken.
-   Bij OK maakt het programma de opera-database meteen op de gekozen plek. Had je al een opera-database
-   op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
-   Klik op OK, sluit het programma en start het opnieuw. Het menu heet dan "Wat wil je doen? (opera)".
-5. Kies waar de opnames heen moeten, net als de locaties bij de films in het menu zelf:
+   Heb je een plek ingevuld, dan maakt het programma de opera-database bij OK meteen daar. Had je al een
+   opera-database op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
+2. Klik in het hoofdmenu op "Opera's >" en kies waar de opnames heen moeten:
    Opera's sorteren > Doelmappen...
    - Map voor beeld: waar de opnames met beeld heen moeten (bijv. O:\BEELD).
      Daaronder komen vanzelf de mappen DVD, ISO, MKV, MP4 ... met daarin de componisten.
@@ -326,11 +317,10 @@ A. Instellen (een keer)
 
 B. Het menu
 -----------
-Het menu ziet eruit als het filmmenu:
+Het operamenu ziet eruit als het filmmenu (met Terug kom je weer in het hoofdmenu):
   links:  Opera's sorteren, Afspeelbaar controleren, Locaties (de mappen waar hij naar opnames zoekt)
   rechts: Opera's, Database bewerken, Dubbele opera's beeld, Dubbele opera's geluid, Lijst maken, Instellingen
-(NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan er niet in: die horen bij
-het filmprogramma.)
+(NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan in het hoofdmenu.)
 
 C. Opera's sorteren (opnames zoeken en in de database zetten)
 -------------------------------------------------------------
@@ -433,8 +423,8 @@ F. Reservekopieen en de opera-lijst
   de prullenbak.
 - Instellingen, tabblad Opera, "Opera-lijst bijwerken": haalt de nieuwste lijst met opera's en hun
   componisten op bij Wikidata (gratis, duurt een paar minuten). Hoeft niet: er zit al een lijst in.
-  Vanaf versie 2026.12.4 haalt het programma (in de opera-modus) ook vanzelf om de 30 dagen de nieuwste
-  lijst op, op de achtergrond. Lukt dat niet (geen internet), dan blijft de oude lijst en probeert hij
+  Het programma haalt ook vanzelf om de 30 dagen de nieuwste lijst op (als je het operamenu opent),
+  op de achtergrond. Lukt dat niet (geen internet), dan blijft de oude lijst en probeert hij
   het de volgende dag opnieuw.
 - Gaat er iets mis, dan zegt de melding waar het gebeurde. Dat staat ook in "opera fouten.txt" in de
   map Instellingen; stuur dat bestand mee als je om hulp vraagt.
