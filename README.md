@@ -87,9 +87,11 @@ Het hoofdmenu:
     ondertitels naast de avi mee in de mp4. Met het vinkje gaat het origineel daarna naar de prullenbak
     (alleen als het nieuwe bestand gecontroleerd is).
   Blu-ray naar MKV: maakt van een blu-ray-map (BDMV) of blu-ray-ISO een mkv met MKVToolNix. Het
-    programma kiest zelf de hoofdfilm (de langste afspeellijst); alle geluidssporen, ondertitels en
-    hoofdstukken gaan mee. Alleen voor blu-rays die niet beveiligd zijn. De mkv komt in de map van de
-    film (bij een ISO: naast de ISO). Met het vinkje gaat de map BDMV of de ISO daarna naar de prullenbak.
+    programma kiest zelf de hoofdfilm (de afspeellijst met de meeste filmdata); alle geluidssporen,
+    ondertitels en hoofdstukken gaan mee, en losse srt's naast de blu-ray ook. Heet de map een rij losse
+    letters, dan komt de naam uit bdinfo.txt (als die er is). Alleen voor blu-rays
+    die niet beveiligd zijn. De mkv komt in de map van de film (bij een ISO: naast de ISO).
+    Met het vinkje gaat de map BDMV of de ISO daarna naar de prullenbak.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
