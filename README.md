@@ -80,6 +80,9 @@ Het hoofdmenu:
                           kies met Ctrl of Shift meer films tegelijk, dan zoek je maar een keer en worden
                           ze allemaal aan die film gekoppeld (of afleveringen van die serie).
     Database bijwerken  - je mappen doorzoeken en alles bijwerken (doe dit na elke verandering)
+                          Daarna zie je wat er nieuw bij is gekomen en wat er bij TMDb bij gevonden is:
+                          oranje = twijfel (naam lijkt niet op TMDb), grijs = niet gevonden.
+                          Klopt het niet: Andere film of serie kiezen...
     Locaties            - de mappen waar je films staan
     Dubbele uitzoeken   - films die je vaker hebt, met welke versie de beste is
                           (Andere film...: is een versie eigenlijk een andere film of een ander jaar?
