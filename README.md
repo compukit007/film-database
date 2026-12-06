@@ -63,8 +63,9 @@ Het hoofdmenu:
     BDMV). Windows opent de ISO zelf en alles wordt gekopieerd en gecontroleerd; geen extra programma
     nodig. De map komt in "Dvd-map in" (leeg = naast de ISO). Met het vinkje gaat de ISO daarna naar de
     prullenbak. Daarna: Films en series > Database bijwerken.
-  MP4/AVI naar MKV: zet mp4's en avi's in een mkv; beeld en geluid blijven precies hetzelfde,
-  ondertitels naast de film gaan mee. De mkv komt in de map bij "MKV opslaan in" (leeg = naast de film).
+  Naar MKV: zet mp4's, avi's en m2ts's (losse blu-ray- of camerabestanden, ook .mts) in een mkv;
+  beeld en geluid blijven precies hetzelfde, ondertitels naast de film gaan mee.
+  De mkv komt in de map bij "MKV opslaan in" (leeg = naast de film).
   (Een avi die de Chromecast niet afspeelt, speelt hij als mkv meestal ook niet af: het beeld blijft hetzelfde.)
   Staat MKVToolNix (gratis) er nog niet op, dan vraagt het programma
   of het geinstalleerd mag worden (via winget van Windows; staat winget nog uit, dan zet het programma
@@ -78,6 +79,14 @@ Het hoofdmenu:
     zoals DivX/XviD met mp3 of ac3; anders wordt die mkv overgeslagen (bijv. HEVC/x265). Ondertitels als
     tekst komen als .srt naast de avi. Met het vinkje gaat de mkv daarna naar de prullenbak (alleen als de
     avi gecontroleerd is) en staat de film als avi in de database.
+  MP4 naar AVI en AVI naar MP4: hetzelfde idee, met FFmpeg. MP4 naar AVI alleen als beeld en geluid in
+    een avi passen (ondertitels als tekst komen als .srt ernaast). Bij AVI naar MP4 gaan losse
+    ondertitels naast de avi mee in de mp4. Met het vinkje gaat het origineel daarna naar de prullenbak
+    (alleen als het nieuwe bestand gecontroleerd is).
+  Blu-ray naar MKV: maakt van een blu-ray-map (BDMV) of blu-ray-ISO een mkv met MKVToolNix. Het
+    programma kiest zelf de hoofdfilm (de langste afspeellijst); alle geluidssporen, ondertitels en
+    hoofdstukken gaan mee. Alleen voor blu-rays die niet beveiligd zijn. De mkv komt in de map van de
+    film (bij een ISO: naast de ISO). Met het vinkje gaat de map BDMV of de ISO daarna naar de prullenbak.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
@@ -227,7 +236,7 @@ nieuwere versie is. Is die er, dan vraagt het: "Nu bijwerken?"
   dezelfde naam, ook als je hem hernoemd hebt) en start vanzelf opnieuw. Je database en
   instellingen blijven gewoon staan.
 - Nee: nu niet. De volgende keer dat je het programma start, vraagt hij het weer.
-- Staat het programma nog een keer open (18+ venster, tweede venster, MP4 naar MKV, Dvd naar ISO),
+- Staat het programma nog een keer open (18+ venster, tweede venster, Naar MKV, Dvd naar ISO),
   dan wacht het bijwerken: dat venster kan nog bezig zijn (bijv. verplaatsen). Laat het afmaken,
   sluit het en klik op Opnieuw proberen (Annuleren = nu niet bijwerken).
 Zonder internet merk je er niets van. Het programma moet wel in een gewone map staan (niet in
