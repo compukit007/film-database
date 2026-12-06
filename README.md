@@ -333,6 +333,7 @@ In de lijst Opera's kies je bovenaan het Genre (Alles, Opera, Concert ...).
 Concerten apart: knop Concerten in het hoofdmenu (of het operamenu). Dezelfde knoppen als bij Opera,
 met een eigen database (Concertdatabase.mdb, naast de opera-database) en eigen doelmappen en zoekmappen.
 De eerste keer vraagt het programma of de concerten uit de opera-database mee moeten verhuizen.
+Lijst maken bij Concerten: de kolom Opera heet daar Titel, het bestand heet Concertlijst.
 D. Opera's (je verzameling bekijken)
 ------------------------------------
 Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je bovenaan.
