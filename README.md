@@ -55,13 +55,22 @@ Het hoofdmenu:
   Na het herstellen gaan alleen de par2-bestanden en bestanden met een echte rommelnaam (zonder
   extensie) naar de prullenbak. (Vanaf versie 2026.12.4: eerder konden ook gewone bestanden die niet in
   de par2 stonden, zoals .vob of .m2v, mee weggegooid worden.)
-- Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
-- MP4 naar MKV (vanaf versie 2026.12.4): zet mp4's in een mkv; beeld en geluid blijven precies hetzelfde,
+- Converter: alles wat omzet, zonder kwaliteitsverlies (er wordt niets opnieuw gecodeerd). Daarin:
+  Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
+  ISO naar DVD: maakt van ISO-bestanden weer gewone dvd-mappen (VIDEO_TS, AUDIO_TS; bij een blu-ray
+    BDMV). Windows opent de ISO zelf en alles wordt gekopieerd en gecontroleerd; geen extra programma
+    nodig. De map komt in "Dvd-map in" (leeg = naast de ISO). Met het vinkje gaat de ISO daarna naar de
+    prullenbak. Daarna: Films en series > Database bijwerken.
+  MP4 naar MKV: zet mp4's in een mkv; beeld en geluid blijven precies hetzelfde,
   ondertitels naast de film gaan mee. De mkv komt in de map bij "MKV opslaan in" (leeg = naast de mp4).
   Staat MKVToolNix (gratis) er nog niet op, dan vraagt het programma
   of het geinstalleerd mag worden (via winget van Windows; staat winget nog uit, dan zet het programma
   het eerst aan). Met het vinkje gaat de mp4 daarna naar de
   prullenbak (alleen als de mkv gecontroleerd is) en staat de film als mkv in de database.
+  MKV naar MP4: het omgekeerde, met het gratis programma FFmpeg (het programma vraagt of het geinstalleerd
+    mag worden, net als MKVToolNix). Ondertitels als tekst (srt) gaan mee; ondertitels als plaatje (van
+    een dvd of blu-ray) kunnen niet in een mp4 en vallen weg. Met het vinkje gaat de mkv daarna naar de
+    prullenbak (alleen als de mp4 gecontroleerd is) en staat de film als mp4 in de database.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
@@ -313,7 +322,7 @@ B. Het menu
 Het menu ziet eruit als het filmmenu:
   links:  Opera's sorteren, Afspeelbaar controleren, Locaties (de mappen waar hij naar opnames zoekt)
   rechts: Opera's, Database bewerken, Dubbele opera's beeld, Dubbele opera's geluid, Lijst maken, Instellingen
-(NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en Dvd naar ISO staan er niet in: die horen bij
+(NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan er niet in: die horen bij
 het filmprogramma.)
 
 C. Opera's sorteren (opnames zoeken en in de database zetten)
