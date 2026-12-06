@@ -285,6 +285,7 @@ A. Instellen (een keer)
        Typ je alleen een naam (bijv. opera database.mdb), dan komt hij naast het programma. Op een andere
        plek: typ de hele plek (bijv. F:\Opera\opera database.mdb) of gebruik Bladeren.
        Map voor de reservekopieen (standaard de map "Database backup" naast de database).
+   Op het tabblad "Concerten" (ernaast; de knop Instellingen... in het menu Concerten opent het meteen):
        De concert-database (standaard Concertdatabase.mdb naast de opera-database) en de map voor
        zijn reservekopieen (standaard dezelfde als bij de opera's). Zet je de concert-database op een
        nieuwe plek, dan vraagt het programma of je huidige concerten mee moeten (kopieren). Is er nog
