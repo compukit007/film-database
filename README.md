@@ -325,7 +325,9 @@ symfonie, requiem en gala. Klopt het niet, klik dan op het vak Genre en typ het 
 Een concert gaat naar MKV\CONCERTEN\<COMPONIST>\...; met verschillende componisten (Nieuwjaarsconcert)
 naar een map met de naam van het concert: MKV\CONCERTEN\Neujahrskonzert 2020. Ballet gaat naar BALLET.
 In de lijst Opera's kies je bovenaan het Genre (Alles, Opera, Concert ...).
-Alleen de concerten: knop Concerten in het menu (dezelfde lijst, meteen met alleen de concerten).
+Concerten apart: knop Concerten in het hoofdmenu (of het operamenu). Dezelfde knoppen als bij Opera,
+met een eigen database (Concertdatabase.mdb, naast de opera-database) en eigen doelmappen en zoekmappen.
+De eerste keer vraagt het programma of de concerten uit de opera-database mee moeten verhuizen.
 D. Opera's (je verzameling bekijken)
 ------------------------------------
 Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je bovenaan.
