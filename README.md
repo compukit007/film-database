@@ -92,6 +92,10 @@ Het hoofdmenu:
     letters, dan komt de naam uit bdinfo.txt (als die er is). Alleen voor blu-rays
     die niet beveiligd zijn. De mkv komt in de map van de film (bij een ISO: naast de ISO).
     Met het vinkje gaat de map BDMV of de ISO daarna naar de prullenbak.
+  Blu-ray naar MP4: hetzelfde, maar in een keer naar een mp4 (met MKVToolNix en FFmpeg). Geluid dat niet
+    goed in een mp4 past (TrueHD/Atmos, PCM) wordt overgeslagen; het gewone Dolby Digital-spoor gaat
+    wel mee. Ondertitels van de blu-ray (plaatjes) kunnen niet mee, losse srt's wel. Eerst komt er een
+    tijdelijke mkv naast de mp4: zorg voor ongeveer twee keer de film aan vrije ruimte.
   Bij alle omzetters naar mkv, mp4 of avi krijg je een melding als alles klaar is.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
