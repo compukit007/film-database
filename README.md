@@ -88,6 +88,8 @@ Het hoofdmenu:
   (In sommige lijsten, zoals Herkennen en Dubbele uitzoeken, kan dat niet: daar moeten de
   regels die bij elkaar horen bij elkaar blijven staan.)
 - 18+ films: dezelfde mogelijkheden, maar in een eigen, aparte database (eventueel met wachtwoord).
+  Bij 18+ Sorteren: Negeren = die film komt bij Bekijken niet meer in de lijst, tot je hem
+  weghaalt bij Genegeerd... (Niet meer negeren). Er wordt niets verplaatst of verwijderd.
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
 - Instellingen: mappen, programma's, sleutels, Kodi's en de taal.
