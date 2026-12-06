@@ -207,7 +207,7 @@ nieuwere versie is. Is die er, dan vraagt het: "Nu bijwerken?"
   dezelfde naam, ook als je hem hernoemd hebt) en start vanzelf opnieuw. Je database en
   instellingen blijven gewoon staan.
 - Nee: nu niet. De volgende keer dat je het programma start, vraagt hij het weer.
-- Staat het programma nog een keer open (het 18+ venster, een tweede venster, Dvd naar ISO),
+- Staat het programma nog een keer open (18+ venster, tweede venster, MP4 naar MKV, Dvd naar ISO),
   dan wacht het bijwerken: dat venster kan nog bezig zijn (bijv. verplaatsen). Laat het afmaken,
   sluit het en klik op Opnieuw proberen (Annuleren = nu niet bijwerken).
 Zonder internet merk je er niets van. Het programma moet wel in een gewone map staan (niet in
