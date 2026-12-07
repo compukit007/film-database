@@ -135,7 +135,9 @@ Het hoofdmenu:
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
   Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot), de
-  feestversiering in de balk aan of uit, en het vinkje "De instellingen van dit programma apart bewaren".
+  feestversiering in de balk aan of uit, het vinkje "De instellingen van dit programma apart bewaren",
+  de Weergave, de Taal / Language, en waar UnRAR en par2 staan (sinds versie 2026.12.7; dat stond
+  eerst op een eigen tabblad Programma's, en Taal en Weergave onderaan het venster).
   Tabblad Films en series: de database en de map voor de reservekopieen.
   Tabblad Downloads: ook de map met de nieuwe NZB's en de map waar ze daarna heen gaan. Werkt na opnieuw starten (het programma vraagt dat meteen).
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
@@ -482,7 +484,7 @@ Voor het uitpakken en repareren van downloads gebruikt het programma:
 - UnRAR.exe (zit bij WinRAR), normaal in C:\Program Files\WinRAR\
 - par2.exe (zit bij SABnzbd), normaal in C:\Program Files\Spotnet\SABnzbd\win\par2\
 Staan ze ergens anders, dan zoekt het programma ze eerst zelf op de bekende plekken.
-Vindt hij ze niet, ga dan naar Instellingen, tabblad Programma's:
+Vindt hij ze niet, ga dan naar Instellingen, tabblad Algemeen:
 - Zoeken... : zoekt het programma op de computer (eerst snel, daarna als je wilt de hele schijf)
 - Bladeren... : zelf aanwijzen waar het staat
 Zonder deze programma's werkt de filmdatabase gewoon, alleen uitpakken/repareren niet.
