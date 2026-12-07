@@ -108,7 +108,8 @@ Het hoofdmenu:
                           oranje = twijfel (naam lijkt niet op TMDb), grijs = niet gevonden.
                           Klopt het niet: Andere film of serie kiezen...
     Locaties            - de mappen waar je films staan
-    Dubbele uitzoeken   - films die je vaker hebt, met welke versie de beste is
+    Dubbele  >          - een menu met Dubbele films en Dubbele series (zie hieronder)
+    Dubbele films       - films die je vaker hebt, met welke versie de beste is
                           (Andere film...: is een versie eigenlijk een andere film of een ander jaar?
                           Koppel hem aan de goede film; daarna kan het bestand ook die naam krijgen)
     Dubbele series      - afleveringen die je vaker hebt, per seizoen
@@ -221,7 +222,7 @@ Herkennen (afleveringen van een serie)
   met "Vorige keer terugzetten".
   Weet je zeker dat de database goed is? Kies dan de lijst "Controleren" en klik op Alles aan: dan
   worden die ook allemaal aangevinkt.
-- Echte dvd's en blu-rays... (in het filmmenu, links onderaan): dvd's en blu-rays die je in de kast hebt
+- Echte dvd's en blu-rays... (in het filmmenu, rechts, onder Dubbele): dvd's en blu-rays die je in de kast hebt
   (niet op de computer) met de hand toevoegen. Kies DVD of Blu-ray, typ de titel (bij een serie ook de
   seizoenen, bijv. 3 of 1-3; leeg = alle) en kies bij TMDb de goede film of serie. Hij komt gewoon tussen
   je films en series, met de poster erbij; bij Formaat staat Echte DVD of Echte Blu-ray. Bij een serie
