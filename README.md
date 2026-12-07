@@ -221,6 +221,14 @@ Herkennen (afleveringen van een serie)
   met "Vorige keer terugzetten".
   Weet je zeker dat de database goed is? Kies dan de lijst "Controleren" en klik op Alles aan: dan
   worden die ook allemaal aangevinkt.
+- Echte dvd's en blu-rays... (in het filmmenu, links onderaan): dvd's en blu-rays die je in de kast hebt
+  (niet op de computer) met de hand toevoegen. Kies DVD of Blu-ray, typ de titel (bij een serie ook de
+  seizoenen, bijv. 3 of 1-3; leeg = alle) en kies bij TMDb de goede film of serie. Hij komt gewoon tussen
+  je films en series, met de poster erbij; bij Formaat staat Echte DVD of Echte Blu-ray. Bij een serie
+  tellen alle afleveringen van die seizoenen mee. Weghalen haalt hem alleen uit de lijst. Afspelen en
+  Map openen kunnen niet (er is geen bestand), en Database bijwerken, Alles op zijn plek en Dubbele
+  films/series slaan ze over. Werkt ook bij 18+. Bij Opera's en Concerten staat dezelfde knop in het menu:
+  daar vul je componist, titel en uitvoering zelf in.
 
 
 De eerste keer
@@ -344,7 +352,8 @@ A. Instellen (een keer)
 B. Het menu
 -----------
 Het operamenu ziet eruit als het filmmenu (met Terug kom je weer in het hoofdmenu):
-  links:  Opera's sorteren, Afspeelbaar controleren, Locaties (de mappen waar hij naar opnames zoekt)
+  links:  Opera's sorteren, Afspeelbaar controleren, Locaties (de mappen waar hij naar opnames zoekt),
+          Echte dvd's en blu-rays (een opname op een echte dvd of blu-ray met de hand toevoegen)
   rechts: Opera's, Database bewerken, Dubbele opera's beeld, Dubbele opera's geluid, Lijst maken, Instellingen
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan in het hoofdmenu.)
 
