@@ -131,7 +131,7 @@ Het hoofdmenu:
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
 - Instellingen: mappen, programma's, sleutels, Kodi's en de taal.
-  Weergave (onderaan bij Instellingen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
+  Weergave (Instellingen, tabblad Algemeen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
   Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot), de
