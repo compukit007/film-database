@@ -185,6 +185,9 @@ Herkennen (afleveringen van een serie)
   naam, bijv. "Alfred J. Kwak (1989) - S01E01-E13". Wat erin staat blijft zoals het is.
   Staan VIDEO_TS en AUDIO_TS los tussen andere bestanden (zonder eigen map), dan maakt het programma
   een map met de goede naam en zet die twee erin.
+- "Ook de titel in het mkv-bestand": bij Overnemen krijgt een .mkv-bestand ook binnenin de goede
+  titel (de titel van de aflevering). Het bestand wordt niet opnieuw gemaakt en de datum blijft
+  hetzelfde. Hiervoor is MKVToolNix (gratis) nodig; staat het er niet op, dan is het vakje grijs.
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
   nooit twee bestanden dezelfde aflevering.
 - Na "Dit is het" en na "Als extra zetten" gaat het programma meteen naar de volgende regel, zodat
