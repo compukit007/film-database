@@ -355,7 +355,8 @@ B. Het menu
 Het operamenu ziet eruit als het filmmenu (met Terug kom je weer in het hoofdmenu):
   links:  Opera's sorteren, Afspeelbaar controleren, Locaties (de mappen waar hij naar opnames zoekt),
           Concerten, Echte dvd's en blu-rays (een opname op een echte dvd of blu-ray met de hand toevoegen)
-  rechts: Database bewerken, Dubbele (een menu met Dubbele opera's beeld en Dubbele opera's geluid),
+  rechts: Opera's (je opera's bekijken), Database bewerken, Dubbele (een menu met Dubbele opera's beeld en
+          Dubbele opera's geluid),
           Lijst maken, Instellingen
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan in het hoofdmenu.)
 
