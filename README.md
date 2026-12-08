@@ -188,6 +188,8 @@ Herkennen (afleveringen van een serie)
 - "Ook de titel in het mkv-bestand": bij Overnemen krijgt een .mkv-bestand ook binnenin de goede
   titel (de titel van de aflevering). Het bestand wordt niet opnieuw gemaakt en de datum blijft
   hetzelfde. Hiervoor is MKVToolNix (gratis) nodig; staat het er niet op, dan is het vakje grijs.
+- Weg met keuzes die nog niet overgenomen zijn? Dan vraagt het programma of ze overgenomen moeten
+  worden. Nee = de vinkjes gaan eraf en hij vraagt het niet nog eens (ook niet bij het afsluiten).
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
   nooit twee bestanden dezelfde aflevering.
 - Na "Dit is het" en na "Als extra zetten" gaat het programma meteen naar de volgende regel, zodat
