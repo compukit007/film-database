@@ -198,6 +198,8 @@ Herkennen (afleveringen van een serie)
   de link van TMDb. Die serie komt bovenaan bij "Zoeken in deze series" en bij "Of als extra bij".
   Ook in de andere zoekvakken (Andere film/serie kiezen, Niet gevonden, Films sorteren) kun je
   "film 603", "tv 22743" of een link van TMDb typen.
+- Niet gevonden bij TMDb, knop Negeren: die films worden niet meer gezocht en staan niet meer in de
+  lijst. Terug: Laten zien: Genegeerd, dan Niet meer negeren.
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
   een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
   Nee = die overslaan.
