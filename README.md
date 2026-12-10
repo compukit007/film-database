@@ -118,7 +118,8 @@ Het hoofdmenu:
                           van dat seizoen. Kijk bij twijfel eerst met Afspelen of het echt dezelfde is.)
                           (Alle seizoenen opruimen...: eerst een lijst met de dubbele afleveringen van alle
                           seizoenen van die serie. Kijk na, verander wat je wilt, en klik op Opruimen...)
-    Alles op zijn plek  - films netjes in de goede map zetten
+    Goed zetten         - een menu met Alles op zijn plek (films netjes in de goede map zetten),
+                          Afleveringen goede naam en Titels in de bestanden
     Bewerken            - zelf titel, jaar, reeks en omschrijving invullen
     Afspelen / Afspelen op Kodi / Map openen
   Sorteren: klik in de lijst met films (en in de lijst met series) bovenaan op de naam van een
@@ -218,14 +219,14 @@ Herkennen (afleveringen van een serie)
   Daarna Database bijwerken. (Niet Verwijderen en opnieuw Toevoegen: dan ben je je gegevens kwijt.)
 - Ga je na Serie herkennen terug naar het overzicht van de series, dan blijft de lijst staan waar hij
   stond (hij springt niet meer terug naar boven).
-- Titels in de bestanden... (in het filmmenu, links onderaan): alle afleveringen die bij Serie
+- Titels in de bestanden... (in het filmmenu onder Goed zetten): alle afleveringen die bij Serie
   herkennen zijn overgenomen krijgen ook binnenin het bestand de titel van de aflevering (TMDb), ook
   de afleveringen die je al eerder gedaan hebt. Eerst een lijst; kies .mkv (snel, MKVToolNix) en/of
   .mp4 en .avi (FFmpeg, het bestand wordt opnieuw weggeschreven, dat duurt langer). Stoppen mag: de
   volgende keer staan alleen de bestanden die nog niet goed zijn erin. De datum blijft hetzelfde.
   Ook bij Afleveringen goede naam staat het vinkje "Ook de titel in het bestand zelf": dan komt dit
   venster na de lijst vanzelf, met de afleveringen uit die lijst.
-- Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
+- Afleveringen goede naam... (in het filmmenu onder Goed zetten): alle afleveringen die bij Serie
   herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven, en als je wilt
   ook bij elkaar in de goede map zetten: "Cheers (1982)\Seizoen 09\Cheers (1982) - S09E24 - Home Malone.mkv"
   (per schijf; lege mappen gaan weg, extra's blijven staan). Heeft een seizoen bij TMDb een eigen
