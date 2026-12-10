@@ -132,7 +132,7 @@ Het hoofdmenu:
   weghaalt bij Genegeerd... (Niet meer negeren). Er wordt niets verplaatst of verwijderd.
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
-- Instellingen: mappen, programma's, sleutels, Kodi's en de taal.
+- Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
   Weergave (Instellingen, tabblad Algemeen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
