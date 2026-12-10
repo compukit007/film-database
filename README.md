@@ -185,9 +185,12 @@ Herkennen (afleveringen van een serie)
   naam, bijv. "Alfred J. Kwak (1989) - S01E01-E13". Wat erin staat blijft zoals het is.
   Staan VIDEO_TS en AUDIO_TS los tussen andere bestanden (zonder eigen map), dan maakt het programma
   een map met de goede naam en zet die twee erin.
-- "Ook de titel in het mkv-bestand": bij Overnemen krijgt een .mkv-bestand ook binnenin de goede
-  titel (de titel van de aflevering). Het bestand wordt niet opnieuw gemaakt en de datum blijft
-  hetzelfde. Hiervoor is MKVToolNix (gratis) nodig; staat het er niet op, dan is het vakje grijs.
+- "Ook de titel in het bestand zelf": bij Overnemen krijgt een .mkv-, .mp4- of .avi-bestand ook
+  binnenin de goede titel (de titel van de aflevering). Bij Database bijwerken leest het programma
+  die titel weer uit, zodat het bestand een volgende keer meteen herkend wordt.
+  Mkv: met MKVToolNix (gratis), het bestand wordt niet opnieuw gemaakt.
+  Mp4/avi: met FFmpeg (gratis), het bestand wordt opnieuw weggeschreven (beeld en geluid blijven
+  hetzelfde, maar het duurt langer). De datum blijft hetzelfde. Geen van beide? Dan is het vakje grijs.
 - Weg met keuzes die nog niet overgenomen zijn? Dan vraagt het programma of ze overgenomen moeten
   worden. Nee = de vinkjes gaan eraf en hij vraagt het niet nog eens (ook niet bij het afsluiten).
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
