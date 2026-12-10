@@ -218,6 +218,13 @@ Herkennen (afleveringen van een serie)
   Daarna Database bijwerken. (Niet Verwijderen en opnieuw Toevoegen: dan ben je je gegevens kwijt.)
 - Ga je na Serie herkennen terug naar het overzicht van de series, dan blijft de lijst staan waar hij
   stond (hij springt niet meer terug naar boven).
+- Titels in de bestanden... (in het filmmenu, links onderaan): alle afleveringen die bij Serie
+  herkennen zijn overgenomen krijgen ook binnenin het bestand de titel van de aflevering (TMDb), ook
+  de afleveringen die je al eerder gedaan hebt. Eerst een lijst; kies .mkv (snel, MKVToolNix) en/of
+  .mp4 en .avi (FFmpeg, het bestand wordt opnieuw weggeschreven, dat duurt langer). Stoppen mag: de
+  volgende keer staan alleen de bestanden die nog niet goed zijn erin. De datum blijft hetzelfde.
+  Ook bij Afleveringen goede naam staat het vinkje "Ook de titel in het bestand zelf": dan komt dit
+  venster na de lijst vanzelf, met de afleveringen uit die lijst.
 - Afleveringen goede naam... (in het filmmenu, rechts onderaan): alle afleveringen die bij Serie
   herkennen zijn overgenomen in een keer de naam "Serie (Jaar) - S01E02 - Titel" geven, en als je wilt
   ook bij elkaar in de goede map zetten: "Cheers (1982)\Seizoen 09\Cheers (1982) - S09E24 - Home Malone.mkv"
