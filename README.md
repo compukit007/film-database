@@ -376,6 +376,11 @@ Het operamenu ziet eruit als het filmmenu (met Terug kom je weer in het hoofdmen
   rechts: Opera's (je opera's bekijken), Database bewerken, Dubbele (een menu met Dubbele opera's beeld en
           Dubbele opera's geluid),
           Lijst maken, Instellingen
+  links onderaan: Titels in de bestanden (de gegevens ook binnenin de bestanden zetten:
+          beeld (mkv, mp4, avi) krijgt de titel 'Componist - Werk', muziek (flac, mp3, m4a, ogg) in elk
+          nummer het album, de componist en het genre; de titels van de nummers blijven. Eerst een lijst.
+          Mkv met MKVToolNix, de rest met FFmpeg (opnieuw weggeschreven). Dvd's en iso's niet.)
+          Bij Concerten staat dezelfde knop.
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan in het hoofdmenu.)
 
 C. Opera's sorteren (opnames zoeken en in de database zetten)
