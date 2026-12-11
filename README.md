@@ -455,16 +455,15 @@ Opnames die je vaker hebt, per groep onder elkaar (blauwe regel = de groep).
 Klik in het operamenu op Dubbele. Daar zijn twee knoppen: Dubbele opera's beeld (dvd, iso, mkv, mp4 ...) en Dubbele opera's geluid
 (flac, mp3 ...). Zo staan beeld en geluid niet door elkaar.
 - Toon: "Zelfde opname" (dezelfde componist, opera en naam) of "Precies hetzelfde bestand" (even groot).
-- Alles begint op Houden. Alleen een kopie die precies even groot is, staat meteen op Prullenbak.
-  "LET OP: andere grootte" = misschien een andere opname: kijk zelf met Afspelen.
+- De lijst is alleen een overzicht (net als bij Dubbele films). Groen = de opname die het liefst blijft
+  (staat echt op de schijf, de grootste). "LET OP: andere grootte" = misschien een andere opname:
+  kijk zelf met Afspelen.
 - Bewerken...: is het eigenlijk een andere opera of opname? Verander de componist, opera of naam; dan
   staat hij niet meer bij deze groep. (Alleen in de database; het bestand blijft waar het is.)
-- Opruimen... met een opname (of de blauwe regel) aangeklikt: net als bij Dubbele films een pagina met
-  alle bestanden van die opera. Per bestand: Houden, Prullenbak, of Uit de lijst (voor een bestand dat
-  er al niet meer is). Dan Uitvoeren... Van elke opname blijft er een die echt op de schijf staat.
-- Opruimen... zonder iets aan te klikken: wat op Prullenbak staat gaat naar de prullenbak en uit de
-  database. Eerst zie je de lijst. Van elke groep blijft er altijd een staan, en die moet echt op de
-  schijf staan.
+- Opruimen...: klik eerst op een opera (een regel of de blauwe regel). Net als bij Dubbele films krijg
+  je een pagina met alle bestanden van die opera. Per bestand: Houden, Prullenbak (een kopie die precies
+  even groot is staat daar al op), of Uit de lijst (voor een bestand dat er al niet meer is). Dan
+  Uitvoeren... Eerst zie je de lijst. Van elke opname blijft er een die echt op de schijf staat.
   Terughalen: uit de prullenbak (op de diskstation uit #recycle).
 
 E2. Lijst maken
