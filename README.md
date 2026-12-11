@@ -186,12 +186,11 @@ Herkennen (afleveringen van een serie)
   naam, bijv. "Alfred J. Kwak (1989) - S01E01-E13". Wat erin staat blijft zoals het is.
   Staan VIDEO_TS en AUDIO_TS los tussen andere bestanden (zonder eigen map), dan maakt het programma
   een map met de goede naam en zet die twee erin.
-- "Ook de titel in het bestand zelf": bij Overnemen krijgt een .mkv-, .mp4- of .avi-bestand ook
-  binnenin de goede titel (de titel van de aflevering). Bij Database bijwerken leest het programma
-  die titel weer uit, zodat het bestand een volgende keer meteen herkend wordt.
-  Mkv: met MKVToolNix (gratis), het bestand wordt niet opnieuw gemaakt.
-  Mp4/avi: met FFmpeg (gratis), het bestand wordt opnieuw weggeschreven (beeld en geluid blijven
-  hetzelfde, maar het duurt langer). De datum blijft hetzelfde. Geen van beide? Dan is het vakje grijs.
+- "Ook de titel in het bestand zelf": bij Overnemen krijgt een .mkv-bestand ook binnenin de goede
+  titel (de titel van de aflevering). Bij Database bijwerken leest het programma die titel weer uit
+  (ook uit mp4 en avi), zodat het bestand een volgende keer meteen herkend wordt.
+  Alleen mkv, met MKVToolNix (gratis): het bestand wordt niet opnieuw gemaakt, dus het gaat snel.
+  Mp4 en avi blijven zoals ze zijn. De datum blijft hetzelfde. Geen MKVToolNix? Dan is het vakje grijs.
 - Weg met keuzes die nog niet overgenomen zijn? Dan vraagt het programma of ze overgenomen moeten
   worden. Nee = de vinkjes gaan eraf en hij vraagt het niet nog eens (ook niet bij het afsluiten).
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
@@ -221,8 +220,8 @@ Herkennen (afleveringen van een serie)
   stond (hij springt niet meer terug naar boven).
 - Titels in de bestanden... (in het filmmenu onder Goed zetten): alle afleveringen die bij Serie
   herkennen zijn overgenomen krijgen ook binnenin het bestand de titel van de aflevering (TMDb), ook
-  de afleveringen die je al eerder gedaan hebt. Eerst een lijst; kies .mkv (snel, MKVToolNix) en/of
-  .mp4 en .avi (FFmpeg, het bestand wordt opnieuw weggeschreven, dat duurt langer). Stoppen mag: de
+  de afleveringen die je al eerder gedaan hebt. Alleen .mkv (snel, met MKVToolNix: het bestand wordt
+  niet opnieuw gemaakt); mp4 en avi blijven zoals ze zijn. Eerst een lijst. Stoppen mag: de
   volgende keer staan alleen de bestanden die nog niet goed zijn erin. De datum blijft hetzelfde.
   Ook bij Afleveringen goede naam staat het vinkje "Ook de titel in het bestand zelf": dan komt dit
   venster na de lijst vanzelf, met de afleveringen uit die lijst.
@@ -376,10 +375,9 @@ Het operamenu ziet eruit als het filmmenu (met Terug kom je weer in het hoofdmen
   rechts: Opera's (je opera's bekijken), Database bewerken, Dubbele (een menu met Dubbele opera's beeld en
           Dubbele opera's geluid),
           Lijst maken, Instellingen
-  links onderaan: Titels in de bestanden (de gegevens ook binnenin de bestanden zetten:
-          beeld (mkv, mp4, avi) krijgt de titel 'Componist - Werk', muziek (flac, mp3, m4a, ogg) in elk
-          nummer het album, de componist en het genre; de titels van de nummers blijven. Eerst een lijst.
-          Mkv met MKVToolNix, de rest met FFmpeg (opnieuw weggeschreven). Dvd's en iso's niet.)
+  links onderaan: Titels in de bestanden (de titel ook binnenin de bestanden zetten:
+          opnames in .mkv krijgen de titel 'Componist - Werk'. Eerst een lijst. Met MKVToolNix,
+          het bestand wordt niet opnieuw gemaakt. Mp4, avi, muziek, dvd's en iso's blijven zoals ze zijn.)
           Bij Concerten staat dezelfde knop.
 (NZB-wachtwoorden, Rar's uitpakken, Rommelbestanden en de Converter staan in het hoofdmenu.)
 
