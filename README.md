@@ -459,8 +459,12 @@ Klik in het operamenu op Dubbele. Daar zijn twee knoppen: Dubbele opera's beeld 
   "LET OP: andere grootte" = misschien een andere opname: kijk zelf met Afspelen.
 - Bewerken...: is het eigenlijk een andere opera of opname? Verander de componist, opera of naam; dan
   staat hij niet meer bij deze groep. (Alleen in de database; het bestand blijft waar het is.)
-- Opruimen...: wat op Prullenbak staat gaat naar de prullenbak en uit de database. Eerst zie je de lijst.
-  Van elke groep blijft er altijd een staan, en die moet echt op de schijf staan.
+- Opruimen... met een opname (of de blauwe regel) aangeklikt: net als bij Dubbele films een pagina met
+  alle bestanden van die opera. Per bestand: Houden, Prullenbak, of Uit de lijst (voor een bestand dat
+  er al niet meer is). Dan Uitvoeren... Van elke opname blijft er een die echt op de schijf staat.
+- Opruimen... zonder iets aan te klikken: wat op Prullenbak staat gaat naar de prullenbak en uit de
+  database. Eerst zie je de lijst. Van elke groep blijft er altijd een staan, en die moet echt op de
+  schijf staan.
   Terughalen: uit de prullenbak (op de diskstation uit #recycle).
 
 E2. Lijst maken
