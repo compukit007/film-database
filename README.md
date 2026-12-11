@@ -353,7 +353,7 @@ A. Instellen (een keer)
        zijn reservekopieen (standaard dezelfde als bij de opera's). Zet je de concert-database op een
        nieuwe plek, dan vraagt het programma of je huidige concerten mee moeten (kopieren). Is er nog
        geen concert-database, dan maakt het programma hem bij OK meteen op de gekozen plek.
-       Ook bij de concert-database staat de knop "Menu's voor Access..." (dezelfde menu's als bij opera).
+       Ook bij de concert-database staat de knop "Menu's voor Access..." (zoeken en de hele lijst).
    Bestaat een map nog niet, dan vraagt het programma of het hem moet aanmaken.
    Heb je een plek ingevuld, dan maakt het programma de opera-database bij OK meteen daar. Had je al een
    opera-database op een andere plek, dan vraagt het of die mee moet (Ja = kopieren met al je opnames, Nee = nieuwe lege).
@@ -415,6 +415,14 @@ Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je 
 - Bewerken...: kies een opname en klik op Bewerken... Dan kun je de componist, de opera, de naam van
   de opname en de plek veranderen. (Snel: klik op een vak in de lijst en typ.) Wordt meteen bewaard;
   het bestand zelf wordt niet verplaatst of hernoemd.
+- Opname-info...: het jaar, de dirigent, het orkest, het koor, het label en wie welke rol zong, zoals
+  in een catalogus. Met "Online zoeken..." zoek je de uitvoering op bij MusicBrainz (gratis, op
+  internet): kies de goede uitgave en alles wordt ingevuld. Niet gevonden? Typ het zelf in.
+  Klik op Opslaan. Verplaats of hernoem je de opname later, dan gaat de info mee.
+  (Nog alleen voor opera's, niet voor concerten.)
+  In Access: Instellingen > Opera > "Menu's voor Access..." geeft een hoofdmenu zoals een catalogus:
+  Artiesten, Componisten, Dirigenten, Labels, Opera's (met personages, opnames en rollen), Orkesten,
+  Gespeelde rollen per artiest, het rapport Opnames per artiest, en de bestanden (zoeken, hele lijst).
 - Uit de lijst halen: de regel weghalen (het bestand zelf blijft staan).
 - Opruimen: haalt opnames die niet meer op hun plek staan uit de lijst. Een schijf die niet
   aangesloten is, wordt overgeslagen.
