@@ -460,6 +460,9 @@ Klik in het operamenu op Dubbele. Daar zijn twee knoppen: Dubbele opera's beeld 
   kijk zelf met Afspelen.
 - Bewerken...: is het eigenlijk een andere opera of opname? Verander de componist, opera of naam; dan
   staat hij niet meer bij deze groep. (Alleen in de database; het bestand blijft waar het is.)
+- Negeren: niet echt dubbel (bijvoorbeeld twee uitvoeringen die je allebei houdt)? Klik op de opera en
+  dan op Negeren: hij staat niet meer in de lijst. Met "Genegeerde tonen" zie je ze grijs terug, en met
+  Niet meer negeren telt hij weer mee.
 - Opruimen...: klik eerst op een opera (een regel of de blauwe regel). Net als bij Dubbele films krijg
   je een pagina met alle bestanden van die opera. Per bestand: Houden, Prullenbak (een kopie die precies
   even groot is staat daar al op), of Uit de lijst (voor een bestand dat er al niet meer is). Dan
