@@ -104,6 +104,8 @@ Het hoofdmenu:
                           kies met Ctrl of Shift meer films tegelijk, dan zoek je maar een keer en worden
                           ze allemaal aan die film gekoppeld (of afleveringen van die serie).
     Database bijwerken  - je mappen doorzoeken en alles bijwerken (doe dit na elke verandering)
+                          (kleiner dan 10 MB, samples en trailers slaat hij over; extra's in de map
+                          Extras van een seizoen komen wel mee, ook als ze klein zijn)
                           Daarna zie je wat er nieuw bij is gekomen en wat er bij TMDb bij gevonden is:
                           oranje = twijfel (naam lijkt niet op TMDb), grijs = niet gevonden.
                           Klopt het niet: Andere film of serie kiezen...
