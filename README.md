@@ -57,7 +57,8 @@ Het hoofdmenu:
   Na het herstellen gaan alleen de par2-bestanden en bestanden met een echte rommelnaam (zonder
   extensie) naar de prullenbak. (Vanaf versie 2026.12.4: eerder konden ook gewone bestanden die niet in
   de par2 stonden, zoals .vob of .m2v, mee weggegooid worden.)
-- Converter: alles wat omzet, zonder kwaliteitsverlies (er wordt niets opnieuw gecodeerd). Daarin:
+- Converter: alles wat omzet, zonder kwaliteitsverlies (er wordt niets opnieuw gecodeerd), behalve
+  de drie knoppen naar DVD-ISO (onderaan). Daarin:
   Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
     Met het vinkje gaat de dvd-map daarna naar de prullenbak, alleen als de ISO nagekeken is (dat werkt ook
     op een netwerkschijf). Staat de ISO er al ("Bestaat al"), vink hem dan aan: de ISO wordt alleen
@@ -96,7 +97,14 @@ Het hoofdmenu:
     goed in een mp4 past (TrueHD/Atmos, PCM) wordt overgeslagen; het gewone Dolby Digital-spoor gaat
     wel mee. Ondertitels van de blu-ray (plaatjes) kunnen niet mee, losse srt's wel. Eerst komt er een
     tijdelijke mkv naast de mp4: zorg voor ongeveer twee keer de film aan vrije ruimte.
-  Bij alle omzetters naar mkv, mp4 of avi krijg je een melding als alles klaar is.
+  AVI, MP4 en MKV naar DVD-ISO: maakt van een film een echte dvd als ISO (map VIDEO_TS met VOB-, IFO- en
+    BUP-bestanden) voor een gewone dvd-speler. Het beeld wordt WEL opnieuw gemaakt (dvd-kwaliteit, PAL),
+    dus een HD-film wordt minder scherp, en het duurt ongeveer zo lang als de film. Geluid wordt AC3
+    (hoogstens 3 sporen), elke 5 minuten een hoofdstuk, een Nederlandse ondertitel komt in het beeld.
+    Tot ongeveer 2,5 uur past het op een gewone dvd (4,7 GB), langer = dubbellaags (8,5 GB).
+    Nodig: FFmpeg en DVDStyler (gratis; het programma vraagt of ze geinstalleerd mogen worden).
+    Het origineel blijft altijd staan. Zorg voor vrije ruimte: ongeveer twee keer de dvd.
+  Bij alle omzetters naar mkv, mp4, avi of dvd-ISO krijg je een melding als alles klaar is.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
