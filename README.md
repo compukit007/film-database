@@ -137,6 +137,10 @@ Het hoofdmenu:
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
 - Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
+  Menu's voor Access... (tabblad Films en series, en bij 18+): zoekschermen in het databasebestand
+  voor als je het in Access opent. Films zoeken: op titel, genre (map en TMDb, bijv. Horror) en acteur.
+  Series zoeken: op naam, genre en acteur. 18+: op titel, categorie en acteur (van ThePornDB).
+  Al eerder gemaakt? Klik nog een keer op de knop, dan komen de nieuwe zoekvakken erin.
   Weergave (Instellingen, tabblad Algemeen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
