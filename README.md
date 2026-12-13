@@ -338,7 +338,7 @@ Vindt ThePornDB een film niet, dan kan 18+ Sorteren ook bij StashDB (stashdb.org
    of vraag er een in de Discord van Stash (kanaal voor StashDB-uitnodigingen).
 2. Maak met die code een account op stashdb.org/register en log in.
 3. Klik bovenaan op je gebruikersnaam: daar staat je API-sleutel. Kopieer hem.
-4. In het programma: Instellingen > tabblad API-sleutels > "StashDB API-sleutel" > plakken > OK.
+4. In het programma: Instellingen > tabblad API-sleutels > "StashDB API-sleutel" > plakken > Testen > OK.
 
 Deel je sleutels niet met anderen: iedereen maakt zijn eigen (gratis) sleutel.
 
