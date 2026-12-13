@@ -100,8 +100,8 @@ Het hoofdmenu:
   AVI, MP4 en MKV naar DVD-ISO: maakt van een film een echte dvd als ISO (map VIDEO_TS met VOB-, IFO- en
     BUP-bestanden) voor een gewone dvd-speler, met een menu: Film afspelen, Hoofdstukken (elke 5 minuten,
     met plaatjes), en Ondertitels en Geluid als die er zijn. Titel en poster komen uit de database.
-    Ondertitels (los of in de film, hoogstens 3 talen) zijn echte dvd-ondertitels: aan en uit met de
-    afstandsbediening; Nederlands staat bij het starten aan. Geluid wordt AC3 (hoogstens 3 sporen).
+    Ondertitels (los of in de film, alle talen) zijn echte dvd-ondertitels: aan en uit met de
+    afstandsbediening; Nederlands staat bij het starten aan. Geluid wordt AC3 (hoogstens 8 sporen, NL en EN eerst).
     Het beeld wordt WEL opnieuw gemaakt (dvd-kwaliteit, PAL), dus een HD-film wordt minder scherp, en
     het duurt ongeveer zo lang als de film. Tot ongeveer 2,5 uur past het op een gewone dvd (4,7 GB),
     langer = dubbellaags (8,5 GB). Nodig: FFmpeg en DVDStyler (gratis; het programma vraagt of ze
