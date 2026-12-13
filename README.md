@@ -333,7 +333,9 @@ ThePornDB-sleutel aanvragen (alleen nodig voor de 18+ films)
 
 StashDB-sleutel (mag, voor 18+ Sorteren)
 ----------------------------------------
-Vindt ThePornDB een film niet, dan kan 18+ Sorteren ook bij StashDB (stashdb.org) zoeken.
+Vindt ThePornDB een film niet, dan zoekt het programma ook bij StashDB (stashdb.org):
+18+ Sorteren, en bij 18+ ook Info ophalen en Database bijwerken (eerst ThePornDB, dan StashDB,
+dan TMDb; alleen als de titel echt bijna hetzelfde is).
 1. Je hebt een uitnodigingscode nodig. Die staat op guidelines.stashdb.org (Accessing StashDB),
    of vraag er een in de Discord van Stash (kanaal voor StashDB-uitnodigingen).
 2. Maak met die code een account op stashdb.org/register en log in.
