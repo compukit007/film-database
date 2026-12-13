@@ -98,12 +98,14 @@ Het hoofdmenu:
     wel mee. Ondertitels van de blu-ray (plaatjes) kunnen niet mee, losse srt's wel. Eerst komt er een
     tijdelijke mkv naast de mp4: zorg voor ongeveer twee keer de film aan vrije ruimte.
   AVI, MP4 en MKV naar DVD-ISO: maakt van een film een echte dvd als ISO (map VIDEO_TS met VOB-, IFO- en
-    BUP-bestanden) voor een gewone dvd-speler. Het beeld wordt WEL opnieuw gemaakt (dvd-kwaliteit, PAL),
-    dus een HD-film wordt minder scherp, en het duurt ongeveer zo lang als de film. Geluid wordt AC3
-    (hoogstens 3 sporen), elke 5 minuten een hoofdstuk, een Nederlandse ondertitel komt in het beeld.
-    Tot ongeveer 2,5 uur past het op een gewone dvd (4,7 GB), langer = dubbellaags (8,5 GB).
-    Nodig: FFmpeg en DVDStyler (gratis; het programma vraagt of ze geinstalleerd mogen worden).
-    Het origineel blijft altijd staan. Zorg voor vrije ruimte: ongeveer twee keer de dvd.
+    BUP-bestanden) voor een gewone dvd-speler, met een menu: Film afspelen, Hoofdstukken (elke 5 minuten,
+    met plaatjes), en Ondertitels en Geluid als die er zijn. Titel en poster komen uit de database.
+    Ondertitels (los of in de film, hoogstens 3 talen) zijn echte dvd-ondertitels: aan en uit met de
+    afstandsbediening; Nederlands staat bij het starten aan. Geluid wordt AC3 (hoogstens 3 sporen).
+    Het beeld wordt WEL opnieuw gemaakt (dvd-kwaliteit, PAL), dus een HD-film wordt minder scherp, en
+    het duurt ongeveer zo lang als de film. Tot ongeveer 2,5 uur past het op een gewone dvd (4,7 GB),
+    langer = dubbellaags (8,5 GB). Nodig: FFmpeg en DVDStyler (gratis; het programma vraagt of ze
+    geinstalleerd mogen worden). Het origineel blijft altijd staan. Vrije ruimte: ongeveer twee keer de dvd.
   Bij alle omzetters naar mkv, mp4, avi of dvd-ISO krijg je een melding als alles klaar is.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
