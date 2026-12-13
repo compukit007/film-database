@@ -105,7 +105,8 @@ Het hoofdmenu:
     Het beeld wordt WEL opnieuw gemaakt (dvd-kwaliteit, PAL), dus een HD-film wordt minder scherp, en
     het duurt ongeveer zo lang als de film. Tot ongeveer 2,5 uur past het op een gewone dvd (4,7 GB),
     langer = dubbellaags (8,5 GB). Nodig: FFmpeg en DVDStyler (gratis; het programma vraagt of ze
-    geinstalleerd mogen worden). Het origineel blijft altijd staan. Vrije ruimte: ongeveer twee keer de dvd.
+    geinstalleerd mogen worden). Vrije ruimte: ongeveer twee keer de dvd.
+    Met het vinkje "naar de prullenbak" gaat het origineel weg, alleen als de ISO gecontroleerd is.
   Bij alle omzetters naar mkv, mp4, avi of dvd-ISO krijg je een melding als alles klaar is.
 - Films en series: je hele verzameling bekijken, per genre, zoeken, series met seizoenen,
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
