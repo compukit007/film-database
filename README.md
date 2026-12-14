@@ -57,8 +57,9 @@ Het hoofdmenu:
   Na het herstellen gaan alleen de par2-bestanden en bestanden met een echte rommelnaam (zonder
   extensie) naar de prullenbak. (Vanaf versie 2026.12.4: eerder konden ook gewone bestanden die niet in
   de par2 stonden, zoals .vob of .m2v, mee weggegooid worden.)
-- Converter: alles wat omzet, zonder kwaliteitsverlies (er wordt niets opnieuw gecodeerd), behalve
-  de drie knoppen naar DVD-ISO (onderaan). Bij MKV, MP4, AVI, Blu-ray en DVD-ISO kun je bij Toevoegen...
+- Converter: alles wat omzet, in vier groepen (DVD / ISO maken, MKV maken, MP4 maken, AVI maken),
+  zonder kwaliteitsverlies (er wordt niets opnieuw gecodeerd), behalve
+  de drie knoppen naar DVD-ISO (bij DVD / ISO maken). Bij MKV, MP4, AVI, Blu-ray en DVD-ISO kun je bij Toevoegen...
   ook een los bestand kiezen (knop Bestand...): dan wordt alleen dat ene bestand omgezet. Daarin:
   Dvd naar ISO: maakt van dvd-mappen (VIDEO_TS) losse ISO-bestanden.
     Met het vinkje gaat de dvd-map daarna naar de prullenbak, alleen als de ISO nagekeken is (dat werkt ook
