@@ -95,6 +95,11 @@ Het hoofdmenu:
     letters, dan komt de naam uit bdinfo.txt (als die er is). Alleen voor blu-rays
     die niet beveiligd zijn. De mkv komt in de map van de film (bij een ISO: naast de ISO).
     Met het vinkje gaat de map BDMV of de ISO daarna naar de prullenbak.
+  Ondertitels in MKV zetten (bij MKV maken): zet losse ondertitels (Film.srt, Film.nl.srt ...) in de
+    mkv zelf, met MKVToolNix. Beeld en geluid blijven hetzelfde. Ondertitels met een andere naam kies
+    je zelf met Ondertitels kiezen... (ook meer tegelijk, met Ctrl). Is de nieuwe mkv gecontroleerd,
+    dan gaat de oude naar de prullenbak en krijgt de nieuwe dezelfde naam. Met het vinkje gaan de
+    losse ondertitels daarna ook naar de prullenbak.
   Blu-ray naar MP4: hetzelfde, maar in een keer naar een mp4 (met MKVToolNix en FFmpeg). Geluid dat niet
     goed in een mp4 past (TrueHD/Atmos, PCM) wordt overgeslagen; het gewone Dolby Digital-spoor gaat
     wel mee. Ondertitels van de blu-ray (plaatjes) kunnen niet mee, losse srt's wel. Eerst komt er een
