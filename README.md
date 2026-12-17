@@ -596,8 +596,6 @@ Zonder deze programma's werkt de filmdatabase gewoon, alleen uitpakken/repareren
 
 Map Reserve
 -----------
-- Film database.ps1: het programma als script (als de exe niet wil starten:
-  rechtsklik > Uitvoeren met PowerShell)
 - accessdatabaseengine_X64.exe: de Access Database Engine van Microsoft
 
 Let op: sommige virusscanners vinden een exe die van een PowerShell-script gemaakt is verdacht.
