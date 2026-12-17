@@ -292,6 +292,25 @@ De eerste keer
 - Kies daarna bij Films en series > Locaties de mappen waar je films staan, en klik op Database bijwerken.
 
 
+Extra programma's (winget)
+--------------------------
+Voor sommige knoppen is een gratis programma van iemand anders nodig. Staat dat er nog niet op,
+dan vraagt het programma eerst of het geinstalleerd mag worden.
+- Bij Ja installeert het programma het met winget (zit in Windows 10 en 11; haalt het officiele
+  programma op). De voorwaarden van winget accepteert het programma zelf. Je ziet even een zwart venster.
+- Vraagt Windows "Wil je toestaan dat deze app wijzigingen aanbrengt?", klik dan op Ja.
+- Staat winget nog uit, dan zet het programma het eerst aan.
+- Lukt het niet: installeer of werk "App Installer" (Appinstallatieprogramma) bij in de Microsoft
+  Store en probeer opnieuw. Of installeer het programma zelf (het programma opent dan de downloadpagina).
+Welke programma's, en waar haal je ze:
+  MKVToolNix   MKV maken, ondertitels in MKV zetten   mkvtoolnix.download     (kan via winget)
+  FFmpeg       MKV naar MP4, MKV naar AVI             gyan.dev/ffmpeg/builds  (kan via winget)
+  DVDStyler    DVD-ISO maken                          dvdstyler.org           (kan via winget)
+  WinRAR       Rar's uitpakken                        win-rar.com             (zelf installeren)
+  par2         Rommelbestanden repareren              zit bij SABnzbd: sabnzbd.org (zelf installeren)
+  Access Database Engine  als de database niet opent  in de map Reserve (het programma vraagt zelf)
+
+
 Nieuwe versies (zelf bijwerken)
 -------------------------------
 Bij het starten kijkt het programma op internet (github.com/compukit007/film-database) of er een
