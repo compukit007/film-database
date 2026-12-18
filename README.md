@@ -228,6 +228,9 @@ Herkennen (afleveringen van een serie)
 - In de lijst Series staat in de kolom Goed gezet een v als de namen van alle afleveringen van die
   serie kloppen met TMDb (gezet met "Ook de naam goedzetten"; extra's tellen niet mee). Bij de
   seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
+- Database bijwerken kijkt ook of afleveringen al precies de naam van TMDb hebben (bijv. goedgezet met
+  een andere versie, of zo gedownload). Die staan dan meteen als overgenomen en krijgen de v; er wordt
+  niets hernoemd. Een naam die maar een beetje anders is, telt niet: die zet je met Serie herkennen goed.
 - Een aflevering die in delen is opgeknipt ("Live at Stanley Hotel (1)", "(2)", "pt3") krijgt bij
   "Ook de naam goedzetten" het deel achter de naam: "... - S00E03 - Live at Stanley Hotel - deel 1".
 - Zoek TMDb-nummer (achter "Zoek titel"): typ het nummer van een serie bij TMDb (bijv. 22743) of plak
