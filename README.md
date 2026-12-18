@@ -227,6 +227,8 @@ Herkennen (afleveringen van een serie)
   Scenes" of "Featurette"? Dan staat het al als extra bij dat seizoen klaar (geel).
 - In de lijst Series staat in de kolom Goed gezet een v als de namen van alle bestanden van die
   serie kloppen met TMDb (gezet met "Ook de naam goedzetten"). Die v zet het programma zelf.
+- Een aflevering die in delen is opgeknipt ("Live at Stanley Hotel (1)", "(2)", "pt3") krijgt bij
+  "Ook de naam goedzetten" het deel achter de naam: "... - S00E03 - Live at Stanley Hotel - deel 1".
 - Zoek TMDb-nummer (achter "Zoek titel"): typ het nummer van een serie bij TMDb (bijv. 22743) of plak
   de link van TMDb. Die serie komt bovenaan bij "Zoeken in deze series" en bij "Of als extra bij".
   Ook in de andere zoekvakken (Andere film/serie kiezen, Niet gevonden, Films sorteren) kun je
