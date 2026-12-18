@@ -225,8 +225,8 @@ Herkennen (afleveringen van een serie)
   je snel verder kunt (bijv. een rij extra's na elkaar: steeds alleen op "Als extra zetten" klikken).
 - Staat een bestand in de map Extras van een seizoen ("Season 5\Extras"), of heet het "Deleted
   Scenes" of "Featurette"? Dan staat het al als extra bij dat seizoen klaar (geel).
-- In de lijst Series staat in de kolom Goed gezet een v als alle bestanden van die serie zijn
-  overgenomen. Die v zet het programma zelf.
+- In de lijst Series staat in de kolom Goed gezet een v als de namen van alle bestanden van die
+  serie kloppen met TMDb (gezet met "Ook de naam goedzetten"). Die v zet het programma zelf.
 - Zoek TMDb-nummer (achter "Zoek titel"): typ het nummer van een serie bij TMDb (bijv. 22743) of plak
   de link van TMDb. Die serie komt bovenaan bij "Zoeken in deze series" en bij "Of als extra bij".
   Ook in de andere zoekvakken (Andere film/serie kiezen, Niet gevonden, Films sorteren) kun je
