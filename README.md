@@ -225,8 +225,9 @@ Herkennen (afleveringen van een serie)
   je snel verder kunt (bijv. een rij extra's na elkaar: steeds alleen op "Als extra zetten" klikken).
 - Staat een bestand in de map Extras van een seizoen ("Season 5\Extras"), of heet het "Deleted
   Scenes" of "Featurette"? Dan staat het al als extra bij dat seizoen klaar (geel).
-- In de lijst Series staat in de kolom Goed gezet een v als de namen van alle bestanden van die
-  serie kloppen met TMDb (gezet met "Ook de naam goedzetten"). Die v zet het programma zelf.
+- In de lijst Series staat in de kolom Goed gezet een v als de namen van alle afleveringen van die
+  serie kloppen met TMDb (gezet met "Ook de naam goedzetten"; extra's tellen niet mee). Bij de
+  seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
 - Een aflevering die in delen is opgeknipt ("Live at Stanley Hotel (1)", "(2)", "pt3") krijgt bij
   "Ook de naam goedzetten" het deel achter de naam: "... - S00E03 - Live at Stanley Hotel - deel 1".
 - Zoek TMDb-nummer (achter "Zoek titel"): typ het nummer van een serie bij TMDb (bijv. 22743) of plak
