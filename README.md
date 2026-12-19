@@ -239,6 +239,7 @@ Herkennen (afleveringen van een serie)
   "film 603", "tv 22743" of een link van TMDb typen.
 - Niet gevonden bij TMDb, knop Negeren: die films worden niet meer gezocht en staan niet meer in de
   lijst. Terug: Laten zien: Genegeerd, dan Niet meer negeren.
+- Tijdens "Aangevinkte overnemen..." wordt elk bestand dat klaar is meteen grijs (OVERGENOMEN).
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
   een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
   Nee = die overslaan.
