@@ -240,6 +240,8 @@ Herkennen (afleveringen van een serie)
 - Niet gevonden bij TMDb, knop Negeren: die films worden niet meer gezocht en staan niet meer in de
   lijst. Terug: Laten zien: Genegeerd, dan Niet meer negeren.
 - Tijdens "Aangevinkte overnemen..." wordt elk bestand dat klaar is meteen grijs (OVERGENOMEN).
+- Hoort een bestand bij een andere serie dan de map waar het in staat (in de map Doctor Who (1963),
+  maar het is Doctor Who (2005)), dan zet Overnemen het meteen in de map van die serie.
 - Krijgen bij "Aangevinkte overnemen..." twee bestanden toch dezelfde aflevering, dan zie je eerst
   een waarschuwing. Ja = toch overnemen (bijv. twee versies van dezelfde aflevering),
   Nee = die overslaan.
