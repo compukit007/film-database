@@ -225,6 +225,8 @@ Herkennen (afleveringen van een serie)
   je snel verder kunt (bijv. een rij extra's na elkaar: steeds alleen op "Als extra zetten" klikken).
 - Staat een bestand in de map Extras van een seizoen ("Season 5\Extras"), of heet het "Deleted
   Scenes" of "Featurette"? Dan staat het al als extra bij dat seizoen klaar (geel).
+- Klik je in de lijst op een losse aflevering, dan zie je rechts het plaatje van die aflevering
+  (van TMDb) in plaats van de poster van de serie. Een zelf gekozen poster gaat voor.
 - In de lijst Series staat in de kolom Goed gezet een v als de namen van alle afleveringen van die
   serie kloppen met TMDb (gezet met "Ook de naam goedzetten"; extra's tellen niet mee). Bij de
   seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
