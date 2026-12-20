@@ -140,6 +140,8 @@ Het hoofdmenu:
                           seizoenen van die serie. Kijk na, verander wat je wilt, en klik op Opruimen...)
     Goed zetten         - een menu met Alles op zijn plek (films netjes in de goede map zetten),
                           Afleveringen goede naam en Titels in de bestanden
+                          (Geen genremappen, bijv. een downloadmap? Dan krijgt elke film een eigen
+                          map met de nette naam, of zijn eigen map krijgt de nette naam.)
     Bewerken            - zelf titel, jaar, reeks en omschrijving invullen
     Samen in een groep  - gekozen films (Ctrl of Shift) samen in een eigen groep zetten, bijv.
                           alle films van Bud Spencer. In de lijst een regel; dubbelklik = de films
