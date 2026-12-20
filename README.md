@@ -119,8 +119,8 @@ Het hoofdmenu:
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
                           (bij Soort Films: Locatie is de hele map, zonder Aflevering, Bestand en Map)
-                          (kolommen verslepen = andere volgorde; tandwieltje linksboven of rechtsklik
-                          op de kopjes = kiezen welke kolommen je ziet; per soort lijst onthouden)
+                          (kolommen verslepen = andere volgorde; rechtsklik op de kopjes = kiezen
+                          welke kolommen je ziet; per soort lijst onthouden, bij 18+ apart)
                           Andere film of serie kiezen... (de knop heette eerst Andere film kiezen):
                           kies met Ctrl of Shift meer films tegelijk, dan zoek je maar een keer en worden
                           ze allemaal aan die film gekoppeld (of afleveringen van die serie).
@@ -509,6 +509,8 @@ Links de componisten (met het aantal opnames), rechts de opnames. Zoeken typ je 
   aangesloten is, wordt overgeslagen.
 - Sorteren: klik bovenaan op een kolom (nog een keer = andersom). Het programma onthoudt dat in de
   opera-database: de lijst staat de volgende keer weer zo, tot je op een andere kolom klikt.
+- Kolommen: sleep een kolomkop naar een andere plek, of klik met rechts op de kopjes om te kiezen
+  welke kolommen je ziet (ook bij Database bewerken; apart onthouden voor opera's en concerten).
 
 E. Database bewerken (zoals Films en series > Database bijwerken)
 -------------------------------------------------------
