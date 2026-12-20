@@ -119,8 +119,8 @@ Het hoofdmenu:
   verzamelingen (bijv. alle Harry Potter-films). Hier zitten ook:
     Alle films          - alleen de films; de series staan bij Series (bij Soort kun je Alles kiezen)
                           (bij Soort Films: Locatie is de hele map, zonder Aflevering, Bestand en Map)
-                          (kolommen verslepen = andere volgorde; rechtsklik op de kopjes = kiezen
-                          welke kolommen je ziet. Wordt per soort lijst onthouden.)
+                          (kolommen verslepen = andere volgorde; tandwieltje linksboven of rechtsklik
+                          op de kopjes = kiezen welke kolommen je ziet; per soort lijst onthouden)
                           Andere film of serie kiezen... (de knop heette eerst Andere film kiezen):
                           kies met Ctrl of Shift meer films tegelijk, dan zoek je maar een keer en worden
                           ze allemaal aan die film gekoppeld (of afleveringen van die serie).
