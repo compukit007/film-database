@@ -260,6 +260,8 @@ Herkennen (afleveringen van een serie)
   bestand met de goede naam naar de submap "Dubbel". Kijk daarna bij Dubbele series welke je houdt.
   (Vanaf versie 2026.12.3 van 23 uur; eerder bleef zo'n bestand bij een aflevering met een titel
   gewoon met zijn oude naam staan.)
+  Ook als je twee versies van dezelfde aflevering tegelijk overneemt (vanaf 2026.12.20.2343; eerder
+  bleef er een bestand staan met een naam die begint met "wissel-").
 - Donkere weergave: de tabbladen (bijv. bij Instellingen) en de keuzelijsten (bijv. Taal en Weergave)
   zijn nu ook donker, zonder witte randen, en een vinkje dat uit staat (kan niet) heeft gewoon
   lichtgrijze tekst.
