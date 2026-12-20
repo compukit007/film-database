@@ -233,6 +233,8 @@ Herkennen (afleveringen van een serie)
   serie kloppen met TMDb (gezet met "Ook de naam goedzetten"; extra's tellen niet mee). Bij de
   seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
   Een overgenomen dvd of iso telt als goed, ook met zijn eigen naam ("ALFRED J. KWAK - DVD 1").
+- Dubbelklik je op een seizoen, dan staat bij elke aflevering in de kolom Goed een v als de naam goed
+  staat (leeg = nog niet goed, - = een extra). De kolom Locatie laat dan de hele map zien.
 - Database bijwerken kijkt ook of afleveringen al precies de naam van TMDb hebben (bijv. goedgezet met
   een andere versie, of zo gedownload). Die staan dan meteen als overgenomen en krijgen de v; er wordt
   niets hernoemd. Een naam die maar een beetje anders is, telt niet: die zet je met Serie herkennen goed.
