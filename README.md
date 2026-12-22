@@ -2,6 +2,8 @@
 
 Handleiding met plaatjes: zie de bestanden bij de nieuwste versie (Releases): Handleiding.Film.database.pdf
 
+Klopt er iets niet, of heb je een vraag of een idee? Mail naar compukitprive@gmail.com
+
 ```nFilm database
 Film database
 =============
@@ -12,6 +14,10 @@ Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als 
 Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen". Vanaf versie 2026.12.3 staat elk onderdeel
 erin, met uitleg en plaatjes (ook downloads, dubbele films en series, Alles op zijn plek, Films die ik
 mis, Lijst vergelijken, Bewerken, Reeksen bij elkaar, Genres beheren en 18+).
+
+Klopt er iets niet, of heb je een vraag of een idee? Mail naar: compukitprive@gmail.com
+Zet er zo mogelijk bij wat je deed, een schermafbeelding van de melding en welke versie je hebt
+(hoofdmenu > Info, rechtsonder). Stuur nooit je wachtwoorden of sleutels mee.
 
 Starten: dubbelklik op "Database.exe".
 (Het programma heette eerst "Film database.exe". Heet het bij jou nog zo, dan krijgt het bij een
