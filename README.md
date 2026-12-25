@@ -170,6 +170,9 @@ Het hoofdmenu:
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
 - Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
+- Gezien: klik op een film of aflevering en dan rechts op Gezien... Kies vandaag of een andere datum.
+  De datum staat in de kolom Gezien. Een heel seizoen: open het, druk op Ctrl+A en klik op Gezien...
+  Bij de seizoenen zie je hoeveel je er gezien hebt (bijv. "4 van 6").
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
   Je bestanden veranderen daardoor niet vanzelf van naam.
 - Klik je in een seizoen op een aflevering, dan zie je rechts waar die aflevering over gaat (in het
