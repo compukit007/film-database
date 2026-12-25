@@ -170,6 +170,10 @@ Het hoofdmenu:
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
 - Lijst maken: een lijst van je films (Excel, webpagina of tekst).
 - Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
+- Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
+  Je bestanden veranderen daardoor niet vanzelf van naam.
+- Klik je in een seizoen op een aflevering, dan zie je rechts waar die aflevering over gaat (in het
+  Nederlands; heeft TMDb die tekst niet, dan in het Engels). Hiervoor is internet nodig.
   Menu's voor Access... (tabblad Films en series, en bij 18+): zoekschermen in het databasebestand
   voor als je het in Access opent. Films zoeken: op titel, genre (map en TMDb, bijv. Horror) en acteur.
   Series zoeken: op naam, genre en acteur. 18+: op titel, categorie en acteur (van ThePornDB).
