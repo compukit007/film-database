@@ -172,9 +172,12 @@ Het hoofdmenu:
 - Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
 - Gezien: klik op een film of aflevering en dan rechts op Gezien... Kies vandaag of een andere datum.
   De datum staat in de kolom Gezien. Een heel seizoen: open het, druk op Ctrl+A en klik op Gezien...
-  Bij de seizoenen zie je hoeveel je er gezien hebt (bijv. "4 van 6").
+  Bij de seizoenen en in de lijst Series zie je hoeveel je er gezien hebt (bijv. "4 van 6"), en in de
+  kolom Volgende welke aflevering je nu kunt kijken.
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
-  Je bestanden veranderen daardoor niet vanzelf van naam.
+  Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
+  S01E02 of 1x02 (in de bestandsnamen blijft het S01E02).
+- Speelduur: een kolom in de filmlijst, bijv. 1u 48m.
 - Klik je in een seizoen op een aflevering, dan zie je rechts waar die aflevering over gaat (in het
   Nederlands; heeft TMDb die tekst niet, dan in het Engels). Hiervoor is internet nodig.
   Menu's voor Access... (tabblad Films en series, en bij 18+): zoekschermen in het databasebestand
@@ -186,7 +189,7 @@ Het hoofdmenu:
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
   Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot), de
   feestversiering in de balk aan of uit, het vinkje "De instellingen van dit programma apart bewaren",
-  de Weergave, de Taal / Language, en waar UnRAR en par2 staan (sinds versie 2026.12.7; dat stond
+  de Weergave, de Taal / Language, en waar UnRAR, MKVToolNix en par2 staan (sinds versie 2026.12.7; dat stond
   eerst op een eigen tabblad Programma's, en Taal en Weergave onderaan het venster).
   Tabblad Films en series: de database en de map voor de reservekopieen.
   Tabblad Downloads: ook de map met de nieuwe NZB's en de map waar ze daarna heen gaan. Werkt na opnieuw starten (het programma vraagt dat meteen).
@@ -239,6 +242,7 @@ Herkennen (afleveringen van een serie)
   (ook uit mp4 en avi), zodat het bestand een volgende keer meteen herkend wordt.
   Alleen mkv, met MKVToolNix (gratis): het bestand wordt niet opnieuw gemaakt, dus het gaat snel.
   Mp4 en avi blijven zoals ze zijn. De datum blijft hetzelfde. Geen MKVToolNix? Dan is het vakje grijs.
+  Een portable versie wijs je aan bij Instellingen, tabblad Algemeen (mkvmerge.exe).
 - Weg met keuzes die nog niet overgenomen zijn? Dan vraagt het programma of ze overgenomen moeten
   worden. Nee = de vinkjes gaan eraf en hij vraagt het niet nog eens (ook niet bij het afsluiten).
 - "Dit is het" zet de andere delen van hetzelfde verhaal in dezelfde map vanzelf goed, maar geeft
@@ -250,7 +254,8 @@ Herkennen (afleveringen van een serie)
 - Klik je in de lijst op een losse aflevering, dan zie je rechts het plaatje van die aflevering
   (van TMDb) in plaats van de poster van de serie. Een zelf gekozen poster gaat voor.
 - In de lijst Series staat in de kolom Goed gezet een v als de namen van alle afleveringen van die
-  serie kloppen met TMDb (gezet met "Ook de naam goedzetten"; extra's tellen niet mee). Bij de
+  serie kloppen met TMDb (gezet met "Ook de naam goedzetten"; extra's tellen niet mee). Is nog niet
+  alles goed, dan zie je hoeveel er goed zijn (bijv. "10 van 12"). Bij de
   seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
   Een overgenomen dvd of iso telt als goed, ook met zijn eigen naam ("ALFRED J. KWAK - DVD 1").
 - Dubbelklik je op een seizoen, dan staat bij elke aflevering in de kolom Goed een v als de naam goed
