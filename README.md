@@ -151,7 +151,8 @@ Het hoofdmenu:
                           van dat seizoen. Kijk bij twijfel eerst met Afspelen of het echt dezelfde is.)
                           (Alle seizoenen opruimen...: eerst een lijst met de dubbele afleveringen van alle
                           seizoenen van die serie. Kijk na, verander wat je wilt, en klik op Opruimen...)
-    Goed zetten         - een menu met Alles op zijn plek (films netjes in de goede map zetten),
+    Goed zetten         - een menu met Alles op zijn plek (films en series netjes in de
+                          goede map zetten; je kiest zelf films, series of allebei),
                           Afleveringen goede naam en Titels in de bestanden
                           (Geen genremappen, bijv. een downloadmap? Dan krijgt elke film een eigen
                           map met de nette naam, of zijn eigen map krijgt de nette naam.)
