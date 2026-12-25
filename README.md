@@ -136,6 +136,10 @@ Het hoofdmenu:
                           Daarna zie je wat er nieuw bij is gekomen en wat er bij TMDb bij gevonden is:
                           oranje = twijfel (naam lijkt niet op TMDb), grijs = niet gevonden.
                           Klopt het niet: Andere film of serie kiezen...
+                          Ongeveer een keer per half jaar vraagt het of het de gegevens van TMDb mag
+                          nakijken (verplicht: volgens de regels van TMDb mag je ze niet langer dan 6
+                          maanden bewaren zonder ze opnieuw op te halen). Wat je zelf hebt ingevuld
+                          blijft staan. Stoppen mag, de volgende keer gaat het verder.
     Locaties            - de mappen waar je films staan
     Dubbele  >          - een menu met Dubbele films en Dubbele series (zie hieronder)
     Dubbele films       - films die je vaker hebt, met welke versie de beste is
