@@ -155,11 +155,14 @@ Het hoofdmenu:
     Goed zetten         - een menu met Alles op zijn plek (films en series netjes in de
                           goede map zetten; je kiest zelf films, series of allebei),
                           Afleveringen goede naam en Titels in de bestanden
+                          (Een film uit een groep houdt zijn eigen map, in de map van de groep.)
                           (Geen genremappen, bijv. een downloadmap? Dan krijgt elke film een eigen
                           map met de nette naam, of zijn eigen map krijgt de nette naam.)
     Bewerken            - zelf titel, jaar, reeks en omschrijving invullen
     Samen in een groep  - gekozen films (Ctrl of Shift) samen in een eigen groep zetten, bijv.
                           alle films van Bud Spencer. In de lijst een regel; dubbelklik = de films
+    Uit groep halen     - de gekozen films uit de groep halen (alleen te zien bij een film in een
+                          groep). Er wordt niets verplaatst
     Afspelen / Afspelen op Kodi / Map openen
   Sorteren: klik in de lijst met films (en in de lijst met series) bovenaan op de naam van een
   kolom, bijv. Titel, Jaar, Grootte of Map. De lijst staat dan op volgorde van die kolom.
