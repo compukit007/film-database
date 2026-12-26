@@ -199,7 +199,8 @@ Het hoofdmenu:
   Dit geldt ook voor de databases van 18+, opera's en concerten.
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
   Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
-  S01E02 of 1x02 (in de bestandsnamen blijft het S01E02).
+  S01E02, of 1x02 (alleen in het programma, of ook in de namen die het programma aan je
+  bestanden geeft: "Snowfall (2017) - 1x02 - Titel").
 - Speelduur: een kolom in de filmlijst, bijv. 1u 48m.
 - Klik je in een seizoen op een aflevering, dan zie je rechts waar die aflevering over gaat (in het
   Nederlands; heeft TMDb die tekst niet, dan in het Engels). Hiervoor is internet nodig.
