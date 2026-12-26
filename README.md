@@ -175,6 +175,9 @@ Het hoofdmenu:
   De datum staat in de kolom Gezien. Een heel seizoen: open het, druk op Ctrl+A en klik op Gezien...
   Bij de seizoenen en in de lijst Series zie je hoeveel je er gezien hebt (bijv. "4 van 6"), en in de
   kolom Volgende welke aflevering je nu kunt kijken.
+- Acteurs: klik op een film, aflevering of serie en dan rechts op Acteurs... Je ziet wie erin spelen
+  en wie de regie deed, hoe oud ze toen waren, waar ze geboren zijn, en welke films en series je nog
+  meer van die persoon hebt. Zelf iemand zoeken: Films en series, knop Acteurs en regisseurs...
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
   Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
   S01E02 of 1x02 (in de bestandsnamen blijft het S01E02).
