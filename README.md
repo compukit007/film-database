@@ -188,6 +188,8 @@ Het hoofdmenu:
   genremappen, dan is het het genre van TMDb. Per genre werkt nu ook zonder genremappen.
 - Meer info...: rechts bij een film of serie. Opent de bladzijde bij TMDb, of zoekt hem op bij
   MovieMeter. De score van TMDb staat er ook, bijv. TMDb 78%. Klik op een poster om hem groot te zien.
+- Score van MovieMeter: met een eigen (gratis) sleutel staat het cijfer van MovieMeter naast dat van
+  TMDb, bij films en series. Zie "MovieMeter-sleutel" hieronder.
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
   Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
   S01E02 of 1x02 (in de bestandsnamen blijft het S01E02).
@@ -430,6 +432,13 @@ dan TMDb; alleen als de titel echt bijna hetzelfde is).
 2. Maak met die code een account op stashdb.org/register en log in.
 3. Klik bovenaan op je gebruikersnaam: daar staat je API-sleutel. Kopieer hem.
 4. In het programma: Instellingen > tabblad API-sleutels > "StashDB API-sleutel" > plakken > Testen > OK.
+
+
+MovieMeter-sleutel (mag, voor het cijfer van MovieMeter)
+--------------------------------------------------------
+1. Ga naar www.moviemeter.nl/api en vul onderaan een naam in (bijv. Film database) en je
+   e-mailadres. De sleutel komt per e-mail.
+2. In het programma: Instellingen > tabblad API-sleutels > "MovieMeter API-sleutel" > plakken > Testen > OK.
 
 Deel je sleutels niet met anderen: iedereen maakt zijn eigen (gratis) sleutel.
 
