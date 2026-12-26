@@ -193,6 +193,7 @@ Het hoofdmenu:
 - Database inpakken: gaat vanzelf bij het openen, als er veel lege ruimte in zit (er wordt eerst een
   reservekopie gemaakt). Zo loopt hij niet vol: een Access-database kan niet groter worden dan 2 GB.
   Wordt hij toch bijna vol, dan krijg je een melding.
+  Dit geldt ook voor de databases van 18+, opera's en concerten.
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
   Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
   S01E02 of 1x02 (in de bestandsnamen blijft het S01E02).
