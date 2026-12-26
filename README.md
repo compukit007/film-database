@@ -76,7 +76,8 @@ Het hoofdmenu:
     nodig. De map komt in "Dvd-map in" (leeg = naast de ISO). Met het vinkje gaat de ISO daarna naar de
     prullenbak. Daarna: Films en series > Database bijwerken.
   MP4/AVI/M2TS naar MKV: zet mp4's, avi's en m2ts's (losse blu-ray- of camerabestanden, ook .mts) in een mkv;
-  beeld en geluid blijven precies hetzelfde, ondertitels naast de film gaan mee.
+  beeld en geluid blijven precies hetzelfde, ondertitels naast de film gaan mee
+  (vinkje weg = zonder). Vink zelf aan wat je wilt, of klik op Alles aan.
   De mkv komt in de map bij "MKV opslaan in" (leeg = naast de film).
   (Een avi die de Chromecast niet afspeelt, speelt hij als mkv meestal ook niet af: het beeld blijft hetzelfde.)
   Staat MKVToolNix (gratis) er nog niet op, dan vraagt het programma
@@ -169,7 +170,7 @@ Het hoofdmenu:
   Bij 18+ Sorteren: Negeren = die film komt bij Bekijken niet meer in de lijst, tot je hem
   weghaalt bij Genegeerd... (Niet meer negeren). Er wordt niets verplaatst of verwijderd.
 - Reeksen bij elkaar: films en series die bij elkaar horen samen in een map zetten.
-- Lijst maken: een lijst van je films (Excel, webpagina of tekst).
+- Lijst maken: een lijst van je films (Excel, webpagina of tekst). Je keuzes worden onthouden.
 - Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
 - Gezien: klik op een film of aflevering en dan rechts op Gezien... Kies vandaag of een andere datum.
   De datum staat in de kolom Gezien. Een heel seizoen: open het, druk op Ctrl+A en klik op Gezien...
@@ -181,6 +182,12 @@ Het hoofdmenu:
 - Kijklijst: Films en series, knop Kijklijst... Zet er films en series op die je nog wilt zien. Je ziet
   wanneer ze uitkomen, of wanneer het nieuwe seizoen begint. Met Nieuwe seizoenen van mijn series kijkt
   het programma bij al je series of er iets nieuws komt.
+- Gezien, niet bewaard: Films en series, knop Gezien, niet bewaard... Films en series die je gezien
+  hebt maar niet (meer) hebt. Gooi je iets weg dat op gezien staat, dan komt het hier vanzelf bij.
+- Genre: een kolom in de lijsten. Staat een film in een genremap, dan is dat zijn genre. Gebruik je geen
+  genremappen, dan is het het genre van TMDb. Per genre werkt nu ook zonder genremappen.
+- Meer info...: rechts bij een film of serie. Opent de bladzijde bij TMDb, of zoekt hem op bij
+  MovieMeter. De score van TMDb staat er ook, bijv. TMDb 78%. Klik op een poster om hem groot te zien.
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
   Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
   S01E02 of 1x02 (in de bestandsnamen blijft het S01E02).
@@ -189,6 +196,7 @@ Het hoofdmenu:
   Nederlands; heeft TMDb die tekst niet, dan in het Engels). Hiervoor is internet nodig.
   Menu's voor Access... (tabblad Films en series, en bij 18+): zoekschermen in het databasebestand
   voor als je het in Access opent. Films zoeken: op titel, genre (map en TMDb, bijv. Horror) en acteur.
+  Hiervoor moet Microsoft Access zelf (van Office) erop staan; de Access Database Engine is niet genoeg.
   Series zoeken: op naam, genre en acteur. 18+: op titel, categorie en acteur (van ThePornDB).
   Al eerder gemaakt? Klik nog een keer op de knop, dan komen de nieuwe zoekvakken erin.
   Weergave (Instellingen, tabblad Algemeen): Licht of Donker. Werkt na opnieuw starten. (De meldingen
