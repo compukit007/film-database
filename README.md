@@ -177,6 +177,7 @@ Het hoofdmenu:
 - Instellingen: mappen, programma's, sleutels, Kodi's, de taal en een tabblad Donatie.
 - Gezien: klik op een film of aflevering en dan rechts op Gezien... Kies vandaag of een andere datum.
   De datum staat in de kolom Gezien. Een heel seizoen: open het, druk op Ctrl+A en klik op Gezien...
+  Gebruik je Kodi of Plex? Kies bij Gezien... voor Overnemen van Kodi of Plex...
   Bij de seizoenen en in de lijst Series zie je hoeveel je er gezien hebt (bijv. "4 van 6"), en in de
   kolom Volgende welke aflevering je nu kunt kijken.
 - Acteurs: klik op een film, aflevering of serie en dan rechts op Acteurs... Je ziet wie erin spelen
