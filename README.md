@@ -169,6 +169,10 @@ Het hoofdmenu:
   Klik nog een keer op dezelfde kolom voor de omgekeerde volgorde (oplopend / aflopend).
   (In sommige lijsten, zoals Herkennen en Dubbele uitzoeken, kan dat niet: daar moeten de
   regels die bij elkaar horen bij elkaar blijven staan.)
+- Laten zien als...: je films niet als lijst, maar als Boekenkast (hoesjes op planken), Posterwand,
+  Kaartjes, Tijdlijn, Videotheek (een plank per genre) of Bioscoop. De knop zit onder de films, en
+  rechtsboven bij series, opera's en concerten. Elk onthoudt zijn eigen keuze. Alles bij elkaar
+  instellen: Instellingen, tabblad Algemeen, onder Weergave. Lijst = weer de gewone lijst.
 - 18+ films: dezelfde mogelijkheden, maar in een eigen, aparte database (eventueel met wachtwoord).
   Bij 18+ Sorteren: Negeren = die film komt bij Bekijken niet meer in de lijst, tot je hem
   weghaalt bij Genegeerd... (Niet meer negeren). Er wordt niets verplaatst of verwijderd.
