@@ -11,6 +11,7 @@ Film database
 als eigen werk verspreiden.
 
 Er is ook een handleiding met plaatjes: "Handleiding Film database.pdf" (en als Word-bestand).
+Je opent hem ook met de knop Handleiding, rechtsonder in het hoofdmenu.
 Daarin staan ook "Hoe doe ik...?" en "Problemen oplossen". Vanaf versie 2026.12.3 staat elk onderdeel
 erin, met uitleg en plaatjes (ook downloads, dubbele films en series, Alles op zijn plek, Films die ik
 mis, Lijst vergelijken, Bewerken, Reeksen bij elkaar, Genres beheren en 18+).
@@ -221,6 +222,8 @@ Het hoofdmenu:
   feestversiering in de balk aan of uit, het vinkje "De instellingen van dit programma apart bewaren",
   de Weergave, de Taal / Language, en waar UnRAR, MKVToolNix en par2 staan (sinds versie 2026.12.7; dat stond
   eerst op een eigen tabblad Programma's, en Taal en Weergave onderaan het venster).
+  Opstarten met (tabblad Algemeen): waar het programma mee opent: het hoofdmenu, Films en series, Alle
+  films, Series, Opera's of Concerten. Met Terug kom je in het hoofdmenu.
   Tabblad Films en series: de database en de map voor de reservekopieen.
   Tabblad Downloads: ook de map met de nieuwe NZB's en de map waar ze daarna heen gaan. Werkt na opnieuw starten (het programma vraagt dat meteen).
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
@@ -288,6 +291,8 @@ Herkennen (afleveringen van een serie)
   alles goed, dan zie je hoeveel er goed zijn (bijv. "10 van 12"). Bij de
   seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
   Een overgenomen dvd of iso telt als goed, ook met zijn eigen naam ("ALFRED J. KWAK - DVD 1").
+- Kolommen in de lijst Series en bij de seizoenen: rechtsklik op de kopjes = kiezen welke je ziet (zo zet
+  je Goed gezet uit), verslepen = andere volgorde. Het programma onthoudt het (bij 18+ apart).
 - Dubbelklik je op een seizoen, dan staat bij elke aflevering in de kolom Goed een v als de naam goed
   staat (leeg = nog niet goed, - = een extra). De kolom Locatie laat dan de hele map zien
   (de kolommen Bestand en Map staan er dan niet bij).
