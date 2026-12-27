@@ -50,7 +50,7 @@ het bij het binnenhalen en opruimen van downloads.
 Het hoofdmenu:
 - NZB-wachtwoorden uitlezen: haalt de wachtwoorden uit nieuwe NZB-bestanden en bewaart ze.
 - Rar's uitpakken: pakt downloads uit met die bewaarde wachtwoorden.
-- Films sorteren: zet nieuwe films in genremappen (Actie, Komedie, ...). Heb je de film al,
+- Films sorteren (bij Films en series, Goed zetten): zet nieuwe films in genremappen (Actie, Komedie, ...). Heb je de film al,
   dan zegt hij dat (en of de nieuwe beter is). Een verzameling wordt per film bekeken.
   Een map met meerdere bestanden zonder S01E01 erin: elk bestand wordt bij TMDb nagekeken. Zijn het
   geen films, dan zoekt hij de map bij de series van TMDb op. Passen de bestanden bij die serie (de
@@ -129,6 +129,9 @@ Het hoofdmenu:
                           (bij Soort Films: Locatie is de hele map, zonder Aflevering, Bestand en Map)
                           (kolommen verslepen = andere volgorde; rechtsklik op de kopjes = kiezen
                           welke kolommen je ziet; per soort lijst onthouden, bij 18+ apart)
+                          (Laten zien als..., Films uit een collectie los: alle films los in de lijst
+                          in plaats van samen op een regel. Alleen je collecties zien: Zoeken,
+                          Filmcollecties.)
                           Andere film of serie kiezen... (de knop heette eerst Andere film kiezen):
                           kies met Ctrl of Shift meer films tegelijk, dan zoek je maar een keer en worden
                           ze allemaal aan die film gekoppeld (of afleveringen van die serie).
@@ -156,10 +159,11 @@ Het hoofdmenu:
     Goed zetten         - een menu met Alles op zijn plek (films en series netjes in de
                           goede map zetten; je kiest zelf films, series of allebei),
                           Afleveringen goede naam en Titels in de bestanden
+                          en Films sorteren (nieuwe films in genremappen zetten)
                           (Een film uit een groep houdt zijn eigen map, in de map van de groep.)
                           (Geen genremappen, bijv. een downloadmap? Dan krijgt elke film een eigen
                           map met de nette naam, of zijn eigen map krijgt de nette naam.)
-    Bewerken            - zelf titel, jaar, reeks en omschrijving invullen
+    Bewerken            - zelf titel, jaar, genre, reeks en omschrijving invullen
     Samen in een groep  - gekozen films (Ctrl of Shift) samen in een eigen groep zetten, bijv.
                           alle films van Bud Spencer. In de lijst een regel; dubbelklik = de films
     Uit groep halen     - de gekozen films uit de groep halen (alleen te zien bij een film in een
