@@ -187,7 +187,8 @@ Het hoofdmenu:
   kolom Volgende welke aflevering je nu kunt kijken.
 - Acteurs: klik op een film, aflevering of serie en dan rechts op Acteurs... Je ziet wie erin spelen
   en wie de regie deed, hoe oud ze toen waren, waar ze geboren zijn, en welke films en series je nog
-  meer van die persoon hebt. Zelf iemand zoeken: Films en series, knop Acteurs en regisseurs...
+  meer van die persoon hebt. Zelf iemand zoeken: Films en series, Zoeken,
+  Acteurs en regisseurs... Bij 18+ zit in dat menu Acteurs... (uit je eigen database).
 - Kijklijst: Films en series, knop Kijklijst... Zet er films en series op die je nog wilt zien. Je ziet
   wanneer ze uitkomen, of wanneer het nieuwe seizoen begint. Met Nieuwe seizoenen van mijn series kijkt
   het programma bij al je series of er iets nieuws komt.
