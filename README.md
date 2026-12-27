@@ -294,6 +294,10 @@ Herkennen (afleveringen van een serie)
   alles goed, dan zie je hoeveel er goed zijn (bijv. "10 van 12"). Bij de
   seizoenen van een serie staat in de kolom Naam nog niet goed hoeveel afleveringen nog niet kloppen.
   Een overgenomen dvd of iso telt als goed, ook met zijn eigen naam ("ALFRED J. KWAK - DVD 1").
+- In de lijst Series staat in de kolom Compleet of je alle afleveringen hebt (Ja of Nee, volgens TMDb,
+  zonder specials). Houd de muis op Nee om te zien wat er ontbreekt.
+- Opmerking: klik op een film, serie of groep en dan rechts op Opmerking... De kolom Opmerking zet je
+  aan met rechtsklik op de kopjes. Zoeken kijkt ook in je opmerkingen.
 - Kolommen in de lijst Series en bij de seizoenen: rechtsklik op de kopjes = kiezen welke je ziet (zo zet
   je Goed gezet uit), verslepen = andere volgorde. Het programma onthoudt het (bij 18+ apart).
 - Dubbelklik je op een seizoen, dan staat bij elke aflevering in de kolom Goed een v als de naam goed
