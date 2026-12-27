@@ -204,6 +204,8 @@ Het hoofdmenu:
   Wordt hij toch bijna vol, dan krijg je een melding.
   Dit geldt ook voor de databases van 18+, opera's en concerten.
 - Titels van afleveringen in het Nederlands of het Engels: Instellingen, tabblad Films en series.
+  Herkennen gebruikt dezelfde keuze, ook voor de naam van de serie. Heb je van een serie al
+  afleveringen overgenomen, dan blijft de naam zoals hij was.
   Je bestanden veranderen daardoor niet vanzelf van naam. Daar kies je ook hoe je de nummers ziet:
   S01E02, of 1x02 (alleen in het programma, of ook in de namen die het programma aan je
   bestanden geeft: "Snowfall (2017) - 1x02 - Titel").
