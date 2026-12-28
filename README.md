@@ -226,7 +226,8 @@ Het hoofdmenu:
   van Windows zelf, zoals de vragen met Ja/Nee, blijven licht.) Bij Donker is alle tekst wit,
   ook de grijze uitleg (vanaf versie 2026.12.3); alleen in de lijsten blijft grijs grijs.
   Tabblad Algemeen (het eerste): de lettergrootte van het hele programma (Klein tot Extra groot), de
-  feestversiering in de balk aan of uit, het vinkje "De instellingen van dit programma apart bewaren",
+  feestversiering in de balk aan of uit (in de paasweek liggen er ook elke dag 10 paaseieren verstopt in
+  de menu's: klik erop), het vinkje "De instellingen van dit programma apart bewaren",
   de Weergave, de Taal / Language, en waar UnRAR, MKVToolNix en par2 staan (sinds versie 2026.12.7; dat stond
   eerst op een eigen tabblad Programma's, en Taal en Weergave onderaan het venster).
   Opstarten met (tabblad Algemeen): waar het programma mee opent: het hoofdmenu, Films en series, Alle
