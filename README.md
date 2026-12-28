@@ -58,7 +58,8 @@ Het hoofdmenu:
   (vanaf versie 2026.12.3). Kent TMDb de serie niet, kies hem dan zelf bij "Gevonden film".
   Bij "Sorteren naar" kies je waar de genremappen komen (leeg = in de map met films zelf).
 - Afspeelbaar controleren: kijkt of de Chromecast/Kodi de films in een map kan afspelen.
-  Zo niet, dan kun je ze apart zetten om om te zetten.
+  Zo niet, dan kun je ze apart zetten om om te zetten. Na het verplaatsen gaan de restjes van het
+  downloaden (rar, par2, _brokenlog.txt) naar de prullenbak en gaat de lege oude map weg.
 - Rommelbestanden repareren: geeft downloads met rommelnamen hun echte naam terug en
   repareert kapotte downloads (met par2). Als alles klaar is, krijg je een melding.
   Na het herstellen gaan alleen de par2-bestanden en bestanden met een echte rommelnaam (zonder
