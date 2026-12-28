@@ -237,7 +237,9 @@ Het hoofdmenu:
   Tabblad Downloads: ook de map met de nieuwe NZB's en de map waar ze daarna heen gaan. Werkt na opnieuw starten (het programma vraagt dat meteen).
   (Bij OK schrijft het programma de sleutels en de taal alleen naar de database als je daar iets
   veranderd hebt. Bestaat de map van de database niet, dan zegt het dat in het Nederlands.)
-- Genres beheren: je eigen genres (mappen bij Films sorteren).
+- Genres beheren (bij Films en series, Goed zetten): je eigen genres (mappen bij Films sorteren).
+- Bewerken..., knop Andere naam...: een film of serie zijn Engelse, Nederlandse of originele naam geven.
+  De omschrijving, de poster en de acteurs blijven dan staan.
 Je opera's: in het hoofdmenu staat de knop "Opera's >" (onderaan
 links). Die opent het operamenu (met Terug kom je weer in het hoofdmenu). Kies de eerste keer bij
 Instellingen > Opera (achter 18+) waar de opera-database staat, en bij Opera's sorteren > Doelmappen...
