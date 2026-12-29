@@ -206,6 +206,8 @@ Het hoofdmenu:
   trailer op YouTube. De slogan staat boven de omschrijving, het land eronder.
 - Kolommen Land en Geluid (talen van het geluid, bijv. NL, EN): zet je aan met rechtsklik op de kopjes.
   Ze worden gevuld bij Database bijwerken. Geluid staat in het bestand zelf; niet bij avi en ISO.
+  Klopt het niet of is het leeg? Kies de films (Ctrl of Shift) en klik rechts op Geluid... om zelf
+  NL, EN of andere talen te kiezen. In het bestand zelf verandert er niets.
 - Meer info...: rechts bij een film of serie. Opent de bladzijde bij TMDb, of zoekt hem op bij
   MovieMeter. De score van TMDb staat er ook, bijv. TMDb 78%. Klik op een poster om hem groot te zien.
 - Score van MovieMeter: met een eigen (gratis) sleutel staat het cijfer van MovieMeter naast dat van
