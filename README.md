@@ -375,6 +375,8 @@ Herkennen (afleveringen van een serie)
   zet ze er dan hier bij. Elke film krijgt een eigen regel met poster; binnenin de dvd verandert niets.
   Met Films in de naam zetten... krijgt de map of iso alle filmnamen erbij, bijvoorbeeld
   "Kerstpakket 2 - Red One, If, Twisters". Je ziet de naam eerst en kunt hem nog aanpassen.
+  Staan de films al in de naam (bijvoorbeeld van een andere database), dan zoekt het programma ze zelf op:
+  kijk de lijst na en klik op Aangevinkte koppelen.
   Wil je geen andere naam? Zet dan het vinkje Ook de naam goedzetten uit; dat wordt onthouden.
 - Echte dvd's en blu-rays... (in het filmmenu, onder Series): dvd's en blu-rays die je in de kast hebt
   (niet op de computer) met de hand toevoegen. Kies DVD of Blu-ray, typ de titel (bij een serie ook de
