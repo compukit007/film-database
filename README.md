@@ -427,11 +427,20 @@ nieuwere versie is. Is die er, dan vraagt het: "Nu bijwerken?"
   dezelfde naam, ook als je hem hernoemd hebt) en start vanzelf opnieuw. Je database en
   instellingen blijven gewoon staan.
 - Nee: nu niet. De volgende keer dat je het programma start, vraagt hij het weer.
+- Start de nieuwe versie niet? Dan zet het programma de vorige versie vanzelf terug, met een melding.
+  De kapotte versie wordt overgeslagen; bij een nieuwere vraagt het programma het weer.
 - Staat het programma nog een keer open (18+ venster, tweede venster, MP4/AVI/M2TS naar MKV, Dvd naar ISO),
   dan wacht het bijwerken: dat venster kan nog bezig zijn (bijv. verplaatsen). Laat het afmaken,
   sluit het en klik op Opnieuw proberen (Annuleren = nu niet bijwerken).
 Zonder internet merk je er niets van. Het programma moet wel in een gewone map staan (niet in
 Program Files en niet in een zip), anders mag het zichzelf niet vervangen.
+Start het programma helemaal niet meer, en komt de vorige versie niet vanzelf terug?
+  1. Ga naar github.com/compukit007/film-database/releases/latest en download Database.exe en
+     Database.exe.config (onder Assets).
+  2. Zet ze in de map van het programma, over de oude heen.
+  3. Start het programma weer. Je database en instellingen staan los van het programma en blijven staan.
+  Doet de nieuwste het ook niet? Kies op github.com/compukit007/film-database/releases een oudere versie,
+  klik bij de vraag om bij te werken op Nee, en mail naar compukitprive@gmail.com.
 De nieuwste versie en deze uitleg kun je ook zelf downloaden op:
   https://github.com/compukit007/film-database/releases/latest
 
