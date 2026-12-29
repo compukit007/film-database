@@ -201,6 +201,11 @@ Het hoofdmenu:
   hebt maar niet (meer) hebt. Gooi je iets weg dat op gezien staat, dan komt het hier vanzelf bij.
 - Genre: een kolom in de lijsten. Staat een film in een genremap, dan is dat zijn genre. Gebruik je geen
   genremappen, dan is het het genre van TMDb. Per genre werkt nu ook zonder genremappen.
+- Zoeken in de lijst: kies naast het zoekvak Overal, Op titel of Op acteur. Het programma onthoudt het.
+- Vakjes TMDb, Trailer en MovieMeter (rechts, onder de titel): meteen naar die bladzijde, of naar de
+  trailer op YouTube. De slogan staat boven de omschrijving, het land eronder.
+- Kolommen Land en Geluid (talen van het geluid, bijv. NL, EN): zet je aan met rechtsklik op de kopjes.
+  Ze worden gevuld bij Database bijwerken. Geluid staat in het bestand zelf; niet bij avi en ISO.
 - Meer info...: rechts bij een film of serie. Opent de bladzijde bij TMDb, of zoekt hem op bij
   MovieMeter. De score van TMDb staat er ook, bijv. TMDb 78%. Klik op een poster om hem groot te zien.
 - Score van MovieMeter: met een eigen (gratis) sleutel staat het cijfer van MovieMeter naast dat van
