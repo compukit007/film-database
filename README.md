@@ -209,6 +209,13 @@ Het hoofdmenu:
   Ze worden gevuld bij Database bijwerken. Geluid staat in het bestand zelf; niet bij avi en ISO.
   Klopt het niet of is het leeg? Kies de films (Ctrl of Shift) en klik rechts op Geluid... om zelf
   NL, EN of andere talen te kiezen. In het bestand zelf verandert er niets.
+- Kolom Ondertitels (bijv. NL, EN): ook aan te zetten met rechtsklik op de kopjes. Telt losse bestanden
+  naast de film mee (Film.nl.srt) en ondertitels in het bestand zelf. Een ? = de taal staat er niet bij.
+  Wordt gevuld bij Database bijwerken; de eerste keer duurt dat wat langer.
+- Genre...: rechts bij een film. Kies meer films met Ctrl of Shift om ze in een keer hetzelfde genre te geven.
+- Verwijderen: klik met rechts op een film, aflevering of serie en kies Verwijderen... Je ziet eerst welke
+  bestanden weggaan. Ze gaan naar de prullenbak; heeft een netwerkschijf, NAS of usb-stick geen prullenbak,
+  dan zijn ze echt weg.
 - Meer info...: rechts bij een film of serie. Opent de bladzijde bij TMDb, of zoekt hem op bij
   MovieMeter. De score van TMDb staat er ook, bijv. TMDb 78%. Klik op een poster om hem groot te zien.
 - Score van MovieMeter: met een eigen (gratis) sleutel staat het cijfer van MovieMeter naast dat van
