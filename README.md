@@ -207,12 +207,13 @@ Het hoofdmenu:
   trailer op YouTube. De slogan staat boven de omschrijving, het land eronder.
 - Kolommen Land en Geluid (talen van het geluid, bijv. NL, EN): zet je aan met rechtsklik op de kopjes.
   Ze worden gevuld bij Database bijwerken. Geluid staat in het bestand zelf; niet bij avi en ISO.
-  Klopt het niet of is het leeg? Kies de films (Ctrl of Shift) en klik rechts op Geluid... om zelf
-  NL, EN of andere talen te kiezen. In het bestand zelf verandert er niets.
+  Klopt het niet of is het leeg? Kies de films (Ctrl of Shift), klik erop met de rechtermuisknop en kies
+  Geluid (of de knop Geluid... aan de rechterkant) om zelf NL, EN of andere talen te kiezen. In het bestand zelf verandert er niets.
 - Kolom Ondertitels (bijv. NL, EN): ook aan te zetten met rechtsklik op de kopjes. Telt losse bestanden
   naast de film mee (Film.nl.srt) en ondertitels in het bestand zelf. Een ? = de taal staat er niet bij.
   Wordt gevuld bij Database bijwerken; de eerste keer duurt dat wat langer.
 - Genre...: rechts bij een film. Kies meer films met Ctrl of Shift om ze in een keer hetzelfde genre te geven.
+  Kan ook door met de rechtermuisknop op een film te klikken.
 - Verwijderen: klik met rechts op een film, aflevering of serie en kies Verwijderen... Je ziet eerst welke
   bestanden weggaan. Ze gaan naar de prullenbak; heeft een netwerkschijf, NAS of usb-stick geen prullenbak,
   dan zijn ze echt weg.
