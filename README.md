@@ -314,8 +314,8 @@ Herkennen (afleveringen van een serie)
   zonder specials). Houd de muis op Nee om te zien wat er ontbreekt.
 - Opmerking: klik op een film, serie of groep en dan rechts op Opmerking... De kolom Opmerking zet je
   aan met rechtsklik op de kopjes. Zoeken kijkt ook in je opmerkingen.
-- Kolommen in de lijst Series en bij de seizoenen: rechtsklik op de kopjes = kiezen welke je ziet (zo zet
-  je Goed gezet uit), verslepen = andere volgorde. Het programma onthoudt het (bij 18+ apart).
+- Kolommen in de lijst Series, bij de seizoenen en in Serie herkennen: rechtsklik op de kopjes = kiezen
+  welke je ziet (zo zet je Goed gezet uit), verslepen = andere volgorde. Het programma onthoudt het (bij 18+ apart).
 - Dubbelklik je op een seizoen, dan staat bij elke aflevering in de kolom Goed een v als de naam goed
   staat (leeg = nog niet goed, - = een extra). De kolom Locatie laat dan de hele map zien
   (de kolommen Bestand en Map staan er dan niet bij).
